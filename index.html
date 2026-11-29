@@ -1,0 +1,1511 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Present Perfect: прошлое, которое ещё не закончилось | Dias English</title>
+<meta name="description" content="Present Perfect по-человечески: have + V3, for и since, ever, already, yet, разница с Past Simple, ошибки русскоязычных и 10 упражнений с разбором. Разбор от Диаса.">
+<meta property="og:title" content="Present Perfect: прошлое, которое ещё не закончилось">
+<meta property="og:description" content="have + V3, for и since, ever и already. С озвучкой, анимациями и 10 упражнениями.">
+<meta name="theme-color" content="#EA6C86">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ccircle cx=%2250%22 cy=%2250%22 r=%2246%22 fill=%22%23EA6C86%22/%3E%3Ccircle cx=%2250%22 cy=%2250%22 r=%2218%22 fill=%22%23F1CA65%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&family=Marck+Script&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#FBF3E2;--paper:#FFFAF0;--ink:#1F1B1A;--ink2:#4A4342;
+  --pink:#EA6C86;--pink2:#FFB8C7;--pinkD:#C9405F;
+  --green:#85BA6C;--greenD:#4C8A36;
+  --yel:#F1CA65;--yelD:#9A6E00;
+  --blue:#7FC4DF;--blue2:#65A8C8;--blueD:#22709A;
+  --r:32px;--rs:20px;
+  --f:"Rubik",system-ui,sans-serif;--s:"Marck Script",cursive;--c:"Cormorant Garamond",Georgia,serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:70px}
+html,main{overflow-x:clip}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 17px/1.6 var(--f);overflow-x:hidden;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
+[lang="en"]{hyphens:manual;-webkit-hyphens:manual}
+img,video,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3{font-weight:600;line-height:1.12;letter-spacing:-.01em;margin:0 0 .5em;text-wrap:balance}
+h1,h2{hyphens:manual;-webkit-hyphens:manual}
+h1{font-size:clamp(36px,8.4vw,76px)}
+h2{font-size:clamp(30px,6vw,52px)}
+h3{font-size:clamp(21px,3.4vw,27px)}
+.sc{font-family:var(--s);font-weight:400;color:var(--pink);letter-spacing:0;font-size:1.08em}
+.on-pink .sc,.on-blue .sc,.on-green .sc{color:#fff}
+p{margin:0 0 .85em}
+.wrap{width:min(1160px,100% - 32px);margin-inline:auto}
+.narrow{max-width:760px}
+.lead{font-size:clamp(18px,2.4vw,21px);color:var(--ink2)}
+.cap{font-family:var(--c);font-style:italic;font-weight:500;font-size:19px;color:var(--ink2)}
+section{padding:72px 0;position:relative}
+@media(min-width:834px){section{padding:104px 0}body{font-size:18px}}
+
+/* progress + header */
+.prog{position:fixed;inset:0 0 auto 0;height:4px;z-index:60;background:transparent}
+.prog i{display:block;height:100%;width:100%;background:var(--pink);transform-origin:0 50%;transform:scaleX(0)}
+.top{position:sticky;top:0;z-index:50;background:var(--cream);border-bottom:2px dashed var(--pink2)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px}
+.logo{font-weight:700;font-size:22px;display:inline-flex;align-items:baseline;gap:1px;transition:transform .25s}
+.logo:hover{transform:rotate(-2deg)}
+.logo i{font-style:normal;font-family:var(--s);font-weight:400;color:var(--pink);font-size:1.25em}
+.navb{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:0 18px;border-radius:999px;background:var(--green);color:#fff;border:3px solid var(--paper);box-shadow:0 0 0 2px var(--green);font-weight:600;font-size:15px;transition:transform .2s,background .2s}
+.navb:hover{transform:translateY(-2px);background:var(--greenD);box-shadow:0 0 0 2px var(--greenD)}
+.nav-dl{position:fixed;z-index:70;inset:0;background:rgba(31,27,26,.35);display:none;align-items:flex-start;justify-content:flex-end;padding:72px 16px 16px}
+.nav-dl.open{display:flex}
+.nav-p{background:var(--paper);border:2.5px dashed var(--pink);border-radius:var(--r);padding:22px;width:min(380px,100%);max-height:calc(100vh - 100px);overflow:auto}
+.nav-p a{display:flex;align-items:center;gap:10px;padding:11px 14px;border-radius:16px;font-weight:500;transition:background .2s,transform .2s}
+.nav-p a:hover{background:var(--pink2);transform:translateX(3px)}
+.nav-p a.cur{background:var(--pink);color:#fff}
+.nav-p a b{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--yel);font-size:13px;flex:none}
+.x{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;border:2px solid var(--ink);background:var(--paper);margin-left:auto;transition:transform .2s,background .2s}
+.x:hover{transform:rotate(90deg);background:var(--pink2)}
+.nav-h{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.nav-h h3{margin:0}
+
+/* buttons */
+.btns{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;font-weight:600;font-size:17px;line-height:1;text-align:center;border:3px solid var(--pink);background:var(--yel);color:var(--ink);transition:transform .2s,background .2s,border-color .2s}
+.btn:hover{transform:translateY(-3px) rotate(-1deg)}
+.btn.yel:hover{background:#F6D886}
+.btn.blue{background:var(--blue);border-color:var(--pink);color:var(--ink)}
+.btn.blue:hover{background:var(--blue2)}
+.btn.green{background:var(--green);border-color:var(--paper);color:#fff;box-shadow:0 0 0 2px var(--green)}
+.btn.green:hover{background:var(--greenD)}
+.btn.pink{background:var(--pink);border-color:var(--yel);color:#fff}
+.btn.pink:hover{background:var(--pinkD)}
+.btn.wide{width:100%}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* scallops */
+.scal{position:relative}
+.scal::after,.scal-t::before{content:"";position:absolute;left:0;right:0;height:22px;background:radial-gradient(circle at 50% 0,var(--sc,var(--pink)) 21px,transparent 22px) 0 0/44px 22px repeat-x}
+.scal::after{top:100%}
+.scal-t::before{bottom:100%;background:radial-gradient(circle at 50% 100%,var(--sc,var(--pink)) 21px,transparent 22px) 0 0/44px 22px repeat-x}
+@media(min-width:834px){.scal::after,.scal-t::before{height:36px;background-size:72px 36px}.scal::after{background-image:radial-gradient(circle at 50% 0,var(--sc,var(--pink)) 35px,transparent 36px)}.scal-t::before{background-image:radial-gradient(circle at 50% 100%,var(--sc,var(--pink)) 35px,transparent 36px)}}
+
+/* panels and cards */
+.panel{border-radius:var(--r);padding:28px 22px;position:relative}
+@media(min-width:834px){.panel{padding:44px}}
+.on-pink{background:var(--pink);color:#fff;--sc:var(--pink)}
+.on-blue{background:var(--blue2);color:#fff;--sc:var(--blue2)}
+.on-green{background:var(--green);color:#fff;--sc:var(--green)}
+.on-yel{background:var(--yel);--sc:var(--yel)}
+.dash{border:2.5px dashed var(--pink);border-radius:40px;padding:12px}
+.dash.b{border-color:var(--blue2)}
+.dash.g{border-color:var(--green)}
+.card{background:var(--paper);border:3px solid var(--blue);border-radius:var(--r);padding:24px;transition:transform .25s,border-color .25s,background .25s}
+.card:hover{transform:translateY(-4px) rotate(-.4deg)}
+.card.p{border-color:var(--pink)}.card.g{border-color:var(--green)}.card.y{border-color:var(--yel)}
+.card.p:hover{border-color:var(--pinkD)}.card.g:hover{border-color:var(--greenD)}.card.y:hover{border-color:#E0AE2E}.card:not(.p):not(.g):not(.y):hover{border-color:var(--blue2)}
+.grid{display:grid;gap:18px}
+@media(min-width:700px){.g2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:900px){.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(min-width:600px) and (max-width:899px){.g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.big{font-weight:700;font-size:clamp(48px,9vw,84px);line-height:1;display:block;text-align:center}
+.mt{margin-top:28px}.mt2{margin-top:56px}
+
+/* blob frames */
+.fr{position:relative;aspect-ratio:1;background:var(--fc,var(--yel));clip-path:var(--cp)}
+.fr>img,.fr>video,.fr>.in{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;clip-path:var(--cp);transform:scale(.92);background:var(--fi,var(--pink2))}
+.fr>img.cut{object-fit:contain;object-position:50% 100%}
+.cp-fl{--cp:url(#cpFl)}.cp-ar{--cp:url(#cpAr)}.cp-cl{--cp:url(#cpCl)}.cp-gh{--cp:url(#cpGh)}.cp-sq{--cp:url(#cpSq)}
+
+/* turkish word highlight */
+.w{font-weight:600;white-space:nowrap}
+.w i{font-style:normal}
+.w .r{color:var(--blueD)}
+.w .a{color:var(--pinkD)}
+.w .a2{color:var(--greenD)}
+.w .ch{background:var(--yel);color:var(--ink);border-radius:6px;padding:0 3px}
+.on-pink .w .r,.on-blue .w .r,.on-green .w .r{color:#fff;text-decoration:none}
+.on-pink .w .a,.on-blue .w .a,.on-green .w .a{color:var(--yel)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:15px;color:var(--ink2)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend b{width:14px;height:14px;border-radius:50%;display:inline-block}
+
+/* example line with tts */
+.ex{display:flex;align-items:flex-start;gap:12px;padding:14px 16px;border-radius:var(--rs);background:var(--paper);border:2px solid var(--pink2);margin:10px 0;transition:border-color .2s,transform .2s}
+.ex:hover{border-color:var(--pink);transform:translateX(3px)}
+.ex .tt{flex:1;min-width:0}
+.ex .tr{display:block;font-weight:600;font-size:1.06em;color:var(--ink)}
+.ex .ru{display:block;color:var(--ink2);font-size:.95em}
+.ex .ru em{font-family:var(--c);font-size:1.12em}
+.say{flex:none;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:2.5px solid var(--pink);background:var(--yel);transition:transform .2s,background .2s}
+.say:hover{transform:scale(1.08) rotate(-6deg);background:#F6D886}
+.say.on{background:var(--pink);border-color:var(--yel)}
+.say.on svg{color:#fff}
+.say svg{width:20px;height:20px}
+.on-pink .ex,.on-blue .ex,.on-green .ex{color:var(--ink)}
+
+/* hero */
+.hero{padding:28px 0 40px;background:var(--pink);color:#fff;--sc:var(--pink);margin-bottom:22px}
+@media(min-width:834px){.hero{padding:56px 0 64px;margin-bottom:36px}}
+.hero-g{display:grid;gap:28px;align-items:center}
+@media(min-width:900px){.hero-g{grid-template-columns:1.15fr .85fr;gap:48px}}
+.hero h1 .sc{display:block;font-size:.82em;line-height:1.1;color:var(--yel)}
+.hero .lead{color:#fff}
+.hero .cap{color:#FFF3F5}
+.hero-art{position:relative;max-width:440px;margin-inline:auto;width:100%}
+.hero-art .fr{--fc:var(--yel);--fi:var(--blue)}
+.wordb{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:22px 0 26px}
+.blk{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 18px;border-radius:999px;font-weight:700;font-size:clamp(22px,4.6vw,32px);line-height:1;border:3px solid var(--paper);background:var(--blue2);color:#fff}
+.blk.a{background:var(--yel);color:var(--ink)}
+.blk.a2{background:var(--green)}
+.blk.pl{background:transparent;border-color:transparent;min-width:20px;padding:0 4px}
+.blk.res{background:var(--paper);color:var(--ink);border-color:var(--yel)}
+.deco{position:absolute;pointer-events:none}
+.note{font-size:15px;line-height:1.5;padding:14px 18px;border-radius:var(--rs);background:rgba(255,255,255,.18);border:2px dashed rgba(255,255,255,.7);margin-top:22px}
+
+/* paths */
+.path{display:flex;flex-direction:column;gap:12px}
+.path .big{color:var(--pink)}
+.path.b .big{color:var(--blueD)}
+.path.g .big{color:var(--greenD)}
+.path h3{text-align:center}
+.path p{margin:0}
+.tag{display:inline-flex;align-self:center;align-items:center;justify-content:center;min-height:32px;padding:0 14px;border-radius:999px;background:var(--cream);font-size:14px;font-weight:500}
+
+/* steps chain */
+.steps{position:relative;display:grid;gap:14px;padding-left:56px}
+.steps::before{content:"";position:absolute;left:21px;top:22px;bottom:22px;width:4px;border-radius:4px;background:var(--pink2)}
+.steps .ln{position:absolute;left:21px;top:22px;width:4px;border-radius:4px;background:var(--pink);height:calc(100% - 44px);transform-origin:50% 0;transform:scaleY(0)}
+.st{position:relative;background:var(--paper);border:3px solid var(--pink2);border-radius:var(--rs);padding:16px 18px;transition:border-color .3s,transform .3s}
+.st:hover{transform:translateX(4px)}
+.st.lit{border-color:var(--pink)}
+.st .n{position:absolute;left:-56px;top:12px;width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;background:var(--paper);border:3px solid var(--pink2);transition:background .3s,border-color .3s,color .3s}
+.st.lit .n{background:var(--pink);border-color:var(--yel);color:#fff}
+.st b[lang]{display:block;font-size:1.08em}
+.st small{color:var(--ink2);font-size:15px}
+.two{display:grid;gap:28px;align-items:start}
+@media(min-width:900px){.two{grid-template-columns:1fr 1fr;gap:48px}.two.r{grid-template-columns:.8fr 1.2fr}}
+.sticky-art{position:relative;max-width:360px;margin-inline:auto;width:100%}
+@media(min-width:900px){.sticky-art{position:sticky;top:110px}}
+
+/* conditions */
+.conds{display:grid;gap:12px;counter-reset:c}
+@media(min-width:700px){.conds{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cond{display:flex;gap:14px;align-items:flex-start;background:var(--paper);border-radius:var(--rs);padding:16px;border:2.5px solid var(--yel);transition:transform .2s,border-color .2s}
+.cond:hover{transform:translateY(-3px);border-color:var(--pink)}
+.cond .ic{flex:none;width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--yel)}
+.cond .ic svg{width:22px;height:22px}
+.cond p{margin:0;font-size:16px}
+.cond p small{display:block;color:var(--ink2);font-size:14px}
+
+/* timeline */
+.tl{background:var(--paper);border-radius:var(--r);padding:24px 18px;border:3px solid var(--blue)}
+@media(min-width:834px){.tl{padding:32px}}
+.tl-bar{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:18px 0 10px}
+.tl-bar div{height:48px;border-radius:14px;background:var(--cream);position:relative;overflow:hidden;border:2px solid var(--blue)}
+.tl-bar div i{position:absolute;inset:0;background:var(--blue2);transform-origin:0 50%;transform:scaleX(var(--f,1))}
+.tl-bar div span{position:relative;z-index:1;display:flex;height:100%;align-items:center;justify-content:center;font-weight:700;font-size:15px}
+.tl-ab{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:14px;padding:12px 14px;border-radius:16px;background:var(--pink2);font-size:15px}
+.tl-ab b.d{display:inline-flex;align-items:center;justify-content:center;min-width:64px;height:36px;border-radius:999px;background:var(--pink);color:#fff;font-size:15px}
+.tl-now{display:flex;justify-content:space-between;font-size:14px;color:var(--ink2)}
+
+/* builder */
+.stage{background:var(--paper);border-radius:var(--r);border:3px solid var(--yel);padding:24px 18px;min-height:300px;display:flex;flex-direction:column;justify-content:center}
+@media(min-width:834px){.stage{padding:40px}}
+.stage .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;min-height:70px}
+.stage .blk{border-color:var(--paper)}
+.ltr{display:inline-block;position:relative}
+.ltr .k,.ltr .gg{display:inline-block}
+.ltr .gg{position:absolute;left:0;top:0;opacity:0}
+.stage-c{text-align:center;margin-top:18px;min-height:56px}
+.dots{display:flex;gap:8px;justify-content:center;margin-top:14px}
+.dots i{width:10px;height:10px;border-radius:50%;background:var(--pink2);transition:background .3s,transform .3s}
+.dots i.on{background:var(--pink);transform:scale(1.3)}
+
+/* harmony */
+.hm{display:grid;gap:22px}
+@media(min-width:900px){.hm{grid-template-columns:1fr 1fr;align-items:center}}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 18px;border-radius:999px;border:2.5px solid var(--blue2);background:var(--paper);font-weight:600;transition:transform .2s,background .2s,color .2s,border-color .2s}
+.chip:hover{transform:translateY(-2px);background:#EAF6FB}
+.chip.on{background:var(--blue2);color:#fff}
+.hm-out{background:var(--paper);border:3px solid var(--pink);border-radius:var(--r);padding:24px;text-align:center}
+.hm-word{font-size:clamp(30px,6vw,46px);font-weight:700;min-height:1.3em}
+.hm-word .v{background:var(--yel);border-radius:8px;padding:0 4px;color:var(--ink)}
+.hm-sfx{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:16px}
+.hm-sfx span{display:flex;align-items:center;justify-content:center;height:52px;border-radius:16px;border:2.5px solid var(--pink2);font-weight:700;font-size:20px;transition:background .3s,border-color .3s,transform .3s,color .3s}
+.hm-sfx span.on{background:var(--pink);border-color:var(--yel);color:#fff;transform:translateY(-6px)}
+.hm-rule{font-size:15px;color:var(--ink2);margin-top:12px;min-height:3em}
+
+/* toggle timeline (dır) */
+.seg{display:inline-flex;flex-wrap:wrap;gap:6px;padding:6px;border-radius:999px;background:var(--paper);border:2.5px solid var(--green)}
+.seg button{min-height:44px;padding:0 18px;border-radius:999px;border:0;background:transparent;font-weight:600;transition:background .2s,color .2s}
+.seg button:hover{background:#EAF4E4}
+.seg button.on{background:var(--green);color:#fff}
+.dr{background:var(--paper);border-radius:var(--r);border:3px solid var(--green);padding:22px 18px;margin-top:16px}
+.dr svg{width:100%;height:auto;overflow:visible}
+.dr .say-row{display:flex;align-items:center;gap:12px;justify-content:center;margin-top:8px;flex-wrap:wrap;text-align:center}
+.dr .say-row b{font-size:clamp(20px,4vw,28px)}
+
+/* d/t */
+.dt{display:grid;gap:12px}
+@media(min-width:700px){.dt{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.dtc{background:var(--paper);border-radius:var(--rs);border:3px solid var(--blue);padding:18px;text-align:center;transition:transform .2s}
+.dtc:hover{transform:translateY(-3px)}
+.dtc .wd{font-size:clamp(24px,4.4vw,32px);font-weight:700}
+.dtc .sw{display:inline-block;position:relative}
+.dtc .sw .o,.dtc .sw .n2{display:inline-block}
+.dtc .sw .n2{position:absolute;left:0;top:0}
+.dtc small{display:block;color:var(--ink2)}
+
+/* sov */
+.sov{background:var(--paper);border-radius:var(--r);border:3px solid var(--blue);padding:24px 16px}
+.sov .lab{font-family:var(--c);font-style:italic;font-size:19px;color:var(--ink2);text-align:center;margin:0 0 8px}
+.sov .line{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;min-height:56px}
+.wc{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 16px;border-radius:16px;font-weight:600;background:var(--cream);border:2.5px solid var(--pink2)}
+.wc.s{border-color:var(--blue2)}.wc.o{border-color:var(--yel)}.wc.v{border-color:var(--pink);background:var(--pink2)}
+.sov .arrow{display:flex;justify-content:center;margin:10px 0}
+
+/* table to cards */
+.tbl{width:100%;border-collapse:separate;border-spacing:0 8px}
+.tbl th{text-align:left;font-size:14px;font-weight:500;color:var(--ink2);padding:0 14px}
+.tbl td{background:var(--paper);padding:12px 14px;vertical-align:middle}
+.tbl td:first-child{border-radius:16px 0 0 16px;font-weight:600}
+.tbl td:last-child{border-radius:0 16px 16px 0;width:56px}
+.tbl tr.row{transition:transform .2s}
+.tbl tr.row:hover{transform:translateX(4px)}
+.tbl td.tr2{color:var(--ink2);font-family:var(--c);font-style:italic;font-size:18px}
+.tbl tr.more{display:none}
+.tbl.all tr.more{display:table-row}
+@media(max-width:699px){
+  .tbl,.tbl tbody,.tbl tr,.tbl td{display:block;width:100%}
+  .tbl thead{display:none}
+  .tbl tr.row{display:grid;grid-template-columns:1fr auto;gap:2px 10px;background:var(--paper);border-radius:var(--rs);padding:14px 16px;margin:10px 0;border:2px solid var(--pink2)}
+  .tbl.all tr.more{display:grid}
+  .tbl td{padding:0;background:none;border-radius:0!important}
+  .tbl td:first-child{grid-column:1}
+  .tbl td.tr2{grid-column:1}
+  .tbl td.mn{grid-column:1}
+  .tbl td:last-child{grid-column:2;grid-row:1/4;align-self:center;width:auto}
+}
+
+/* flip cards */
+.flips{display:grid;gap:14px}
+@media(min-width:700px){.flips{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1000px){.flips{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.flip{perspective:1000px;min-height:190px;border:0;background:none;padding:0;text-align:left}
+.flip .fi{position:relative;width:100%;height:100%;min-height:190px;transition:transform .6s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
+.flip.on .fi{transform:rotateY(180deg)}
+.flip .fa,.flip .fb{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:var(--r);padding:22px;display:flex;flex-direction:column;justify-content:space-between;gap:10px}
+.flip .fa{background:var(--blue2);color:#fff}
+.flip .fb{background:var(--paper);border:3px solid var(--blue2);transform:rotateY(180deg)}
+.flip:nth-child(3n+2) .fa{background:var(--pink)}.flip:nth-child(3n+2) .fb{border-color:var(--pink)}
+.flip:nth-child(3n+3) .fa{background:var(--green)}.flip:nth-child(3n+3) .fb{border-color:var(--green)}
+.flip:hover .fi{transform:rotateY(8deg)}
+.flip.on:hover .fi{transform:rotateY(172deg)}
+.flip .fq{font-size:20px;font-weight:600}
+.flip .hint{font-size:14px;opacity:.9;display:flex;align-items:center;gap:6px}
+.flip .fb b{font-size:19px}
+.flip .fb .row2{display:flex;align-items:center;justify-content:space-between;gap:10px}
+
+/* mistakes */
+.mis{display:grid;gap:16px}
+@media(min-width:900px){.mis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.mi{background:var(--paper);border-radius:var(--r);padding:22px;border:3px solid var(--pink2);transition:transform .2s,border-color .2s}
+.mi:hover{transform:translateY(-3px);border-color:var(--pink)}
+.mi .bad,.mi .good{display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:14px;font-weight:600;margin:8px 0}
+.mi .bad{background:#FDE3E8;text-decoration:line-through;text-decoration-color:var(--pinkD);text-decoration-thickness:2px}
+.mi .good{background:#E7F2E0}
+.mi .bad svg,.mi .good svg{width:20px;height:20px;flex:none}
+.mi .good .say{margin-left:auto;width:38px;height:38px}
+.mi p{margin:6px 0 0;font-size:16px;color:var(--ink2)}
+
+/* details */
+details.dd{background:var(--paper);border-radius:var(--rs);border:2.5px solid var(--blue);margin:10px 0;transition:border-color .2s}
+details.dd:hover{border-color:var(--blue2)}
+details.dd summary{list-style:none;cursor:pointer;padding:16px 18px;font-weight:600;display:flex;align-items:center;justify-content:space-between;gap:12px}
+details.dd summary::-webkit-details-marker{display:none}
+details.dd summary svg{width:22px;height:22px;flex:none;transition:transform .3s}
+details.dd[open] summary svg{transform:rotate(45deg)}
+details.dd .dc{padding:0 18px 16px}
+
+/* summary */
+.sum{display:grid;gap:14px}
+@media(min-width:700px){.sum{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sm{border-radius:var(--r);padding:22px;color:#fff;transition:transform .2s}
+.sm:hover{transform:translateY(-4px) rotate(.5deg)}
+.sm:nth-child(4n+1){background:var(--pink)}.sm:nth-child(4n+2){background:var(--blue2)}.sm:nth-child(4n+3){background:var(--green)}.sm:nth-child(4n+4){background:var(--yel);color:var(--ink)}
+.sm .f{display:block;font-weight:700;font-size:20px;margin-bottom:6px}
+.sm p{margin:0}
+
+/* quiz */
+.qz{display:grid;gap:16px}
+.q{background:var(--paper);border-radius:var(--r);padding:22px;border:3px solid var(--blue)}
+.q:nth-child(3n+2){border-color:var(--pink)}.q:nth-child(3n+3){border-color:var(--green)}
+.q h3{font-size:19px;display:flex;gap:10px;align-items:flex-start}
+.q h3 .nn{flex:none;display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--yel);font-size:15px}
+.opts{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.opt{min-height:48px;padding:8px 18px;border-radius:999px;border:2.5px solid var(--blue2);background:var(--cream);font-weight:500;text-align:center;display:inline-flex;align-items:center;justify-content:center;transition:transform .2s,background .2s,border-color .2s}
+.opt:hover{transform:translateY(-2px);background:#EAF6FB}
+.opt.ok{background:#DDF0D3;border-color:var(--greenD)}
+.opt.no{background:#FDE3E8;border-color:var(--pinkD)}
+.opt[disabled]{cursor:default}
+.opt[disabled]:hover{transform:none}
+.why{display:none;margin-top:12px;padding:14px 16px;border-radius:16px;background:var(--cream);font-size:16px}
+.why.show{display:block}
+.why b.res{display:block;margin-bottom:4px}
+.inp{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px}
+.inp input{flex:1 1 200px;min-height:50px;border-radius:999px;border:2.5px solid var(--blue2);padding:0 18px;font:600 18px var(--f);background:var(--cream);color:var(--ink)}
+.inp input:focus{outline:3px solid var(--yel);outline-offset:2px}
+.kb{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.kb button{width:44px;height:44px;border-radius:12px;border:2px solid var(--pink2);background:var(--paper);font-weight:600;transition:background .2s,transform .2s}
+.kb button:hover{background:var(--pink2);transform:translateY(-2px)}
+.build{display:flex;flex-wrap:wrap;gap:8px;min-height:58px;padding:8px;border-radius:18px;border:2.5px dashed var(--blue2);margin-top:10px;align-items:center}
+.build:empty::before{content:"Нажимай на слова по порядку";color:var(--ink2);font-size:15px;padding:0 8px}
+.pool{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.pool .wc{cursor:pointer;transition:transform .2s,background .2s}
+.pool .wc:hover{transform:translateY(-2px);background:var(--pink2)}
+.score{position:sticky;bottom:12px;z-index:5;display:flex;justify-content:center;margin-top:18px}
+.score span{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;background:var(--ink);color:#fff;font-weight:600}
+
+/* footer */
+footer{padding:40px 0 120px;text-align:center;font-size:15px;color:var(--ink2)}
+footer a{border-bottom:2px solid var(--pink2);transition:border-color .2s,color .2s}
+footer a:hover{color:var(--pinkD);border-color:var(--pink)}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);z-index:80;background:var(--ink);color:#fff;padding:12px 18px;border-radius:16px;font-size:15px;max-width:min(420px,calc(100% - 32px));opacity:0;pointer-events:none;transition:opacity .3s}
+.toast.show{opacity:1}
+.hl{background:var(--yel);border-radius:6px;padding:0 4px;font-weight:600;color:var(--ink)}
+.srcs{font-size:14px;color:var(--ink2)}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--blueD);outline-offset:3px}
+
+/* animation start states only when gsap runs */
+.gs .rv{opacity:0;transform:translateY(28px)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.ps{font-size:clamp(19px,3vw,23px);text-align:center;max-width:760px;margin:48px auto 18px}
+.ps .sc{display:block}
+
+.mi,.flip .fb,.on-pink .card,.on-blue .card,.on-green .card,.on-pink details.dd,.on-blue details.dd{color:var(--ink)}
+.unmask .cut{max-width:300px}
+/* section head with sticker art */
+.hh{display:flex;align-items:center;gap:18px;margin-bottom:8px}
+.hh h2{margin:0;flex:1;min-width:0}
+.stk{flex:none;width:88px;height:88px;border-radius:50%;background:var(--paper);border:3px solid var(--pink);display:flex;align-items:center;justify-content:center;transform:rotate(-6deg)}
+.stk svg{width:66px;height:66px}
+.on-pink .stk,.on-blue .stk,.on-green .stk{border-color:var(--yel)}
+@media(min-width:834px){.stk{width:132px;height:132px}.stk svg{width:100px;height:100px}}
+.bob{animation:bob 4.5s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:rotate(-6deg) translateY(0)}50%{transform:rotate(4deg) translateY(-8px)}}
+.sway{animation:sway 5s ease-in-out infinite;transform-origin:50% 100%}
+@keyframes sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+/* ribbon */
+.ribbon{overflow:hidden;background:var(--yel);border-block:3px solid var(--pink);padding:12px 0;margin:8px 0;transform:rotate(-1.2deg)}
+.ribbon.b{background:var(--blue);transform:rotate(1deg)}
+.ribbon .tr8{display:flex;width:max-content;gap:0;animation:mq 38s linear infinite}
+.ribbon.b .tr8{animation-direction:reverse}
+.ribbon span{display:inline-flex;align-items:center;gap:14px;padding:0 14px;font-weight:700;font-size:clamp(18px,3vw,24px);white-space:nowrap}
+.ribbon span svg{width:26px;height:26px}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* floating decor */
+.fd{position:absolute;pointer-events:none;z-index:0}
+section>.wrap{position:relative;z-index:1}
+section{overflow-x:clip}
+/* stamp */
+.stamp{position:absolute;right:4%;top:8%;width:46%;aspect-ratio:1;border-radius:50%;border:5px solid var(--pinkD);color:var(--pinkD);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:clamp(13px,2.6vw,18px);letter-spacing:.06em;transform:rotate(-16deg) scale(0);opacity:0;background:rgba(255,250,240,.75);box-shadow:inset 0 0 0 4px var(--paper),inset 0 0 0 7px var(--pinkD)}
+.stamp.on{animation:stampin .5s cubic-bezier(.3,1.6,.5,1) forwards}
+@keyframes stampin{0%{transform:rotate(-16deg) scale(2.2);opacity:0}100%{transform:rotate(-16deg) scale(1);opacity:1}}
+/* check chips */
+.checks{display:grid;gap:12px;margin-top:18px}
+@media(min-width:700px){.checks{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.chk{display:flex;align-items:center;gap:12px;background:var(--paper);color:var(--ink);border-radius:22px;padding:14px 16px;border:3px solid var(--yel);transition:transform .2s}
+.chk:hover{transform:translateY(-3px) rotate(-1deg)}
+.chk .ic{flex:none;width:48px;height:48px;border-radius:50%;background:var(--pink);color:#fff;display:flex;align-items:center;justify-content:center}
+.chk .ic svg{width:24px;height:24px}
+.sm .f{display:flex;align-items:center;gap:10px}
+.sm .f svg{width:30px;height:30px;flex:none}
+.mi h3{display:flex;align-items:center;gap:10px}
+.mi h3 .ic,.card .ic2{flex:none;width:42px;height:42px;border-radius:50%;background:var(--pink2);display:inline-flex;align-items:center;justify-content:center}
+.mi h3 .ic svg,.card .ic2 svg{width:22px;height:22px}
+.card .ic2{margin-bottom:8px;background:var(--yel)}
+details.dd summary .sl{display:inline-flex;align-items:center;gap:10px}
+details.dd summary .sl svg{width:24px;height:24px;transform:none!important;color:var(--pinkD)}
+@media(prefers-reduced-motion:reduce){.ribbon .tr8{animation:none}.bob,.sway{animation:none}.stamp{transform:rotate(-16deg);opacity:1}}
+.pex{margin:10px 0 0!important;padding:8px 12px;border-radius:14px;background:var(--paper);font-weight:600;color:var(--ink);font-size:16px}
+.card.b .pex,.card.g .pex,.card.p .pex{background:rgba(255,250,240,.92)}
+.sov .wc[style*="display: none"]{display:none!important}
+.on-blue .ex .w .r,.on-green .ex .w .r{color:var(--blueD)}
+.on-blue .ex .w .a,.on-green .ex .w .a{color:var(--pinkD)}
+.on-blue .ex .w .a2,.on-green .ex .w .a2{color:var(--greenD)}
+#sum .sm:nth-child(3){background:var(--paper);color:var(--ink)}
+#voc .tr2 b{font-style:normal;font-family:var(--f);color:var(--greenD);font-weight:700}
+.mst{background:var(--yel);--sc:var(--yel);margin:40px 0 0}
+.mst .wrap{display:grid;gap:24px;align-items:center}
+@media(min-width:900px){.mst .wrap{grid-template-columns:.7fr 1.3fr;gap:48px}}
+.mst .fr{max-width:320px;margin-inline:auto;width:100%;--fc:var(--pink);--fi:var(--blue)}
+.ticks{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:10px}
+.ticks li{display:flex;gap:10px;align-items:flex-start}
+.ticks svg{width:24px;height:24px;flex:none;color:var(--greenD)}
+.unmask{text-align:center;max-width:780px;margin-inline:auto}
+.unmask h2{font-size:clamp(34px,7vw,60px)}
+.unmask .fr{max-width:300px;margin:18px auto 0;--fc:var(--blue);--fi:var(--yel)}
+.scene{background:var(--paper);border:3px solid var(--pink);border-radius:var(--r);padding:24px;transition:transform .25s}
+.scene:hover{transform:translateY(-4px) rotate(-.4deg)}
+.scene.b{border-color:var(--blue2)}
+.scene .sp{width:96px;height:96px;margin:0 0 10px;border-radius:50%;background:var(--pink2);display:flex;align-items:center;justify-content:center}
+.scene.b .sp{background:#DDF0F7}
+.scene .sp svg{width:66px;height:66px}
+.scene p{margin:0 0 .5em}
+.punch{margin-top:14px!important;padding:14px 16px;border-radius:16px;background:var(--pink2);font-weight:600}
+.scene.b .punch{background:#DDF0F7}
+.delay{margin-top:56px;background:var(--paper);border:3px dashed var(--pink);border-radius:var(--r);padding:26px 20px;text-align:center}
+.delay input[type=range]{-webkit-appearance:none;appearance:none;width:100%;max-width:520px;height:14px;border-radius:999px;background:var(--pink2);margin:22px auto 6px;display:block;cursor:pointer}
+.delay input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:38px;height:38px;border-radius:50%;background:var(--pink);border:4px solid var(--paper);box-shadow:0 0 0 3px var(--ink);transition:transform .2s}
+.delay input[type=range]::-moz-range-thumb{width:32px;height:32px;border-radius:50%;background:var(--pink);border:4px solid var(--paper);box-shadow:0 0 0 3px var(--ink)}
+.delay input[type=range]:hover::-webkit-slider-thumb{transform:scale(1.1)}
+.delay input[type=range]:focus-visible{outline:3px solid var(--blueD);outline-offset:6px}
+.dl-sc{display:flex;justify-content:space-between;max-width:520px;margin:0 auto;font-size:14px;color:var(--ink2)}
+.dl-out{margin:18px auto 0;max-width:640px}
+.dl-en{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;font-size:clamp(21px,3.6vw,28px);font-weight:600;line-height:1.3}
+.dl-en b{color:var(--pinkD)}
+.dl-ru{margin:6px 0 0;color:var(--ink2)}
+.dl-num{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px auto 0;max-width:520px}
+.dl-num div{border-radius:20px;padding:14px 10px;background:var(--cream);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.dl-num b{font-size:clamp(26px,5vw,36px);line-height:1.1;font-variant-numeric:tabular-nums}
+.dl-num span{font-size:14px;color:var(--ink2)}
+.dl-num div:last-child{background:var(--green);color:#fff}.dl-num div:last-child span{color:#fff}
+.bridge{font-size:clamp(24px,4.4vw,38px);font-weight:600;line-height:1.2;text-align:center;margin:64px auto 18px;max-width:820px}
+.bridge span{font-family:var(--s);font-weight:400;color:var(--pink);display:block;font-size:1.1em}
+.author{display:grid;gap:22px;align-items:center;margin-top:40px;background:var(--paper);border-radius:var(--r);border:3px solid var(--green);padding:22px}
+@media(min-width:800px){.author{grid-template-columns:260px 1fr;gap:36px;padding:28px}}
+.author .fr{max-width:260px;width:100%;margin-inline:auto;aspect-ratio:3/4;--fc:var(--green);--fi:var(--cream)}
+.author .facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.author .facts span{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:0 14px;border-radius:999px;background:var(--cream);border:2px solid var(--pink2);font-size:15px;font-weight:500}
+.author .facts svg{width:18px;height:18px;color:var(--pinkD)}
+.gal{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:700px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}.gal .gbig{grid-column:1/-1}}
+@media(min-width:1100px){.gal{grid-template-columns:repeat(3,minmax(0,1fr))}.gal .gbig{grid-column:span 2;grid-row:span 2}}
+.gal figure{margin:0;background:var(--paper);border-radius:var(--r);border:3px solid var(--blue);padding:10px;transition:transform .25s,border-color .25s;display:flex;flex-direction:column}
+.gal figure:nth-child(3n+2){border-color:var(--pink)}.gal figure:nth-child(3n+3){border-color:var(--green)}
+.gal figure:hover{transform:translateY(-5px) rotate(.4deg)}
+.gal img{border-radius:18px;width:100%;height:auto;aspect-ratio:1100/688;object-fit:cover;object-position:top;border:1px solid #EFE4CF}
+.gal .gbig img{flex:1}
+.gal figcaption{padding:12px 6px 4px;display:flex;flex-direction:column;gap:2px}
+.gal figcaption small{color:var(--ink2);font-size:15px;line-height:1.4}
+.brw{margin:22px auto 0;max-width:860px;border-radius:24px;border:3px solid var(--ink);background:var(--paper);overflow:hidden;transition:transform .25s}
+.brw:hover{transform:translateY(-4px)}
+.brw .bar{display:flex;gap:7px;align-items:center;padding:10px 14px;border-bottom:3px solid var(--ink);background:var(--cream)}
+.brw .bar i{width:12px;height:12px;border-radius:50%;background:var(--pink)}.brw .bar i:nth-child(2){background:var(--yel)}.brw .bar i:nth-child(3){background:var(--green)}
+.brw .bar span{margin-left:8px;font-size:14px;color:var(--ink2)}
+.brw video{display:block;width:100%;height:auto;aspect-ratio:1100/688;background:var(--cream)}
+.phones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:18px;max-width:920px;margin-inline:auto}
+@media(min-width:800px){.phones{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.ph{border-radius:32px;border:3px solid var(--ink);padding:7px;background:var(--paper);transition:transform .25s;display:flex;flex-direction:column}
+.ph:hover{transform:translateY(-5px) rotate(-.6deg)}
+.ph img{border-radius:24px;width:100%;height:auto;aspect-ratio:9/19;object-fit:cover;object-position:top;background:var(--cream)}
+.ph small{display:block;text-align:center;font-size:14px;padding:8px 4px 4px;color:var(--ink2);line-height:1.35}
+.stats{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:900px){.stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.stt{border-radius:var(--r);padding:22px 14px;text-align:center;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:160px;transition:transform .25s}
+.stt:hover{transform:translateY(-4px) rotate(-1deg)}
+.stt:nth-child(4n+1){background:var(--pink)}.stt:nth-child(4n+2){background:var(--blue2)}.stt:nth-child(4n+3){background:var(--green)}.stt:nth-child(4n+4){background:var(--yel);color:var(--ink)}
+.stt b{font-size:clamp(38px,7vw,58px);line-height:1;font-weight:700;display:block;text-align:center;width:100%;font-variant-numeric:tabular-nums}
+.stt>span{font-size:15px;line-height:1.3}
+.stt b .cnt{font:inherit}
+.day{margin-top:22px;background:var(--paper);border-radius:var(--r);border:2.5px dashed var(--blue2);padding:24px 18px}
+.dbar{display:flex;gap:6px;height:74px;margin:16px 0 12px}
+.dbar div{border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;font-weight:600;line-height:1.15;text-align:center;transform-origin:0 50%;min-width:0;padding:0 4px}
+.dbar div small{font-weight:400;font-size:13px}
+.dbar div:nth-child(1){flex:10;background:var(--pink)}.dbar div:nth-child(2){flex:25;background:var(--blue2)}.dbar div:nth-child(3){flex:10;background:var(--green)}
+.lv{background:var(--paper);border-radius:var(--r);border:2.5px dashed var(--pink);padding:24px 18px;margin-top:22px}
+.bars{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;align-items:end;height:200px;margin:18px 0 6px}
+.bars div{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:8px}
+.bars i{display:block;width:100%;max-width:64px;border-radius:18px 18px 8px 8px;transform-origin:50% 100%}
+.bars div:nth-child(1) i{height:34%;background:var(--pink2)}.bars div:nth-child(2) i{height:46%;background:var(--pink)}
+.bars div:nth-child(3) i{height:58%;background:#A9DCEE}.bars div:nth-child(4) i{height:70%;background:var(--blue2)}
+.bars div:nth-child(5) i{height:84%;background:#B5D9A4}.bars div:nth-child(6) i{height:100%;background:var(--green)}
+.bars span{font-weight:700}
+.lvg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center;font-size:14px;font-weight:600}
+.lvg span{border-radius:999px;padding:8px 4px;display:flex;align-items:center;justify-content:center}
+.lvg span:nth-child(1){background:var(--pink2)}.lvg span:nth-child(2){background:#DDF0F7}.lvg span:nth-child(3){background:#E2F1DA}
+.tags{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:14px}
+.tags span{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:0 14px;border-radius:999px;background:var(--cream);border:2px solid var(--pink2);font-size:15px;font-weight:500}
+.how{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.hw{position:relative;background:var(--paper);border-radius:var(--r);border:2.5px solid var(--pink2);padding:20px 18px 18px;transition:transform .25s,border-color .25s}
+.hw:hover{transform:translateY(-4px);border-color:var(--pink)}
+.hw .hi{width:52px;height:52px;border-radius:16px;background:var(--yel);display:flex;align-items:center;justify-content:center;margin-bottom:10px;transition:transform .25s}
+.hw:hover .hi{transform:rotate(-8deg) scale(1.06)}
+.hw .hi svg{width:28px;height:28px}
+.hw:nth-child(3n+2) .hi{background:var(--pink2)}.hw:nth-child(3n+3) .hi{background:#DDF0F7}
+.hw .nn{position:absolute;right:16px;top:14px;width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:15px}
+.hw h4{margin:0 0 4px;font-size:18px}
+.hw p{margin:0;font-size:16px}
+.pick{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.pick button{display:flex;align-items:center;gap:12px;text-align:left;min-height:64px;padding:12px 16px;border-radius:22px;border:2.5px solid var(--blue2);background:var(--paper);font-weight:500;transition:transform .2s,background .2s,border-color .2s}
+.pick button:hover{transform:translateY(-3px);background:#EAF6FB}
+.pick button.on{background:var(--blue2);color:#fff;border-color:var(--pink)}
+.pick .pi{flex:none;width:40px;height:40px;border-radius:50%;background:var(--yel);display:flex;align-items:center;justify-content:center;color:var(--ink)}
+.pick .pi svg{width:22px;height:22px}
+.pick-r{margin-top:14px;min-height:10px}
+.pick-r .card{border-color:var(--pink)}
+.vs{display:grid;gap:16px;margin-top:56px}
+@media(min-width:800px){.vs{grid-template-columns:1fr 1fr}}
+.vs>div{border-radius:var(--r);padding:24px}
+.vs .no{background:var(--paper);border:3px solid var(--pink2)}
+.vs .yes{background:var(--green);color:#fff}
+.vs ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.vs li{display:flex;gap:10px;align-items:flex-start}
+.vs li svg{width:22px;height:22px;flex:none;margin-top:2px}
+.vs .no svg{color:var(--pinkD)}
+.tonight{margin-top:56px;background:var(--blue2);color:#fff;border-radius:var(--r);padding:28px 20px}
+.tonight h3{color:#fff}
+.tonight .sc{color:var(--yel)}
+.tn{display:grid;gap:12px;margin-top:16px;counter-reset:tn}
+@media(min-width:900px){.tn{grid-template-columns:repeat(3,1fr)}}
+.tn div{background:var(--paper);color:var(--ink);border-radius:22px;padding:18px;display:flex;gap:12px;align-items:flex-start;transition:transform .25s}
+.tn div:hover{transform:translateY(-4px)}
+.tn .ti{flex:none;width:46px;height:46px;border-radius:50%;background:var(--yel);display:flex;align-items:center;justify-content:center}
+.tn .ti svg{width:24px;height:24px}
+.tn p{margin:0}
+.tn small{display:block;color:var(--ink2);font-size:14px}
+.tonight .fin{margin:16px 0 0;font-size:19px;font-weight:600}
+.fine{font-size:14px;color:var(--ink2);text-align:center}
+.price{display:grid;gap:18px;margin-top:56px}
+@media(min-width:900px){.price{grid-template-columns:1.1fr .9fr;align-items:stretch}}
+.price>div:first-child{background:var(--paper);border-radius:var(--r);border:3px solid var(--blue);padding:24px}
+.price ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.price li{display:flex;gap:10px;align-items:flex-start}
+.price li svg{width:22px;height:22px;flex:none;color:var(--greenD);margin-top:2px}
+.pbox{background:var(--pink);color:#fff;border-radius:var(--r);padding:28px 22px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px}
+.amt{font-size:clamp(64px,12vw,96px);font-weight:700;line-height:1}
+.per{font-size:20px;font-weight:600;margin:0}
+.per2{font-size:15px;margin:0;opacity:.95}
+.tmr{display:flex;align-items:center;justify-content:center;gap:6px;margin:10px 0 2px}
+.tmr b{display:inline-flex;align-items:center;justify-content:center;width:76px;height:70px;border-radius:20px;background:var(--paper);color:var(--ink);font-size:36px;font-variant-numeric:tabular-nums}
+.tmr i{font-style:normal;font-size:32px;font-weight:700}
+.tmr-t{font-size:14px;margin:0 0 8px;max-width:360px}
+.paynote{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:center;margin:14px 0 0;font-size:14px;color:var(--ink2)}
+.paynote span{display:inline-flex;align-items:center;gap:6px}
+.paynote svg{width:18px;height:18px;color:var(--greenD)}
+.wa{display:flex;align-items:center;gap:14px;margin:16px auto 0;max-width:560px;padding:14px 18px;border-radius:24px;background:var(--paper);border:3px solid var(--green);transition:transform .2s,background .2s}
+.wa:hover{transform:translateY(-3px);background:#EEF7E9}
+.wa .pi{flex:none;width:46px;height:46px;border-radius:50%;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center}
+.wa .pi svg{width:24px;height:24px}
+.wa small{display:block;color:var(--ink2);font-size:15px}
+.faq{margin-top:48px}
+.ps{font-size:clamp(19px,3vw,23px);text-align:center;max-width:760px;margin:48px auto 18px}
+.ps .sc{display:block}
+.dock{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 10px 10px 20px;border-radius:999px;background:var(--ink);color:#fff;transform:translateY(140%);transition:transform .4s;max-width:560px;margin-inline:auto}
+.dock.show{transform:none}
+.dock p{margin:0;display:flex;flex-direction:column;line-height:1.2;font-size:14px}
+.dock b{font-size:18px;font-variant-numeric:tabular-nums}
+.dock .btn{min-height:48px;padding:0 22px}
+@media(prefers-reduced-motion:reduce){.dock{transition:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <clipPath id="cpFl" clipPathUnits="objectBoundingBox"><circle cx=".5" cy=".27" r=".27"/><circle cx=".5" cy=".73" r=".27"/><circle cx=".27" cy=".5" r=".27"/><circle cx=".73" cy=".5" r=".27"/><rect x=".25" y=".25" width=".5" height=".5"/></clipPath>
+    <clipPath id="cpAr" clipPathUnits="objectBoundingBox"><path d="M0 .5A.5 .5 0 0 1 1 .5V1H0Z"/></clipPath>
+    <clipPath id="cpGh" clipPathUnits="objectBoundingBox"><path d="M0 .5A.5 .5 0 0 1 1 .5V.9a.125 .1 0 0 1-.25 0a.125 .1 0 0 1-.25 0a.125 .1 0 0 1-.25 0a.125 .1 0 0 1-.25 0Z"/></clipPath>
+    <clipPath id="cpCl" clipPathUnits="objectBoundingBox"><circle cx=".28" cy=".58" r=".27"/><circle cx=".55" cy=".42" r=".36"/><circle cx=".78" cy=".62" r=".22"/><rect x=".28" y=".5" width=".5" height=".35"/></clipPath>
+    <clipPath id="cpSq" clipPathUnits="objectBoundingBox"><rect width="1" height="1" rx=".24"/></clipPath>
+  </defs>
+  <symbol id="daisy" viewBox="0 0 100 100"><g fill="#fff" stroke="#E9DCC6" stroke-width="2"><ellipse cx="50" cy="22" rx="12" ry="20"/><ellipse cx="50" cy="78" rx="12" ry="20"/><ellipse cx="22" cy="50" rx="20" ry="12"/><ellipse cx="78" cy="50" rx="20" ry="12"/><ellipse cx="30" cy="30" rx="12" ry="19" transform="rotate(-45 30 30)"/><ellipse cx="70" cy="70" rx="12" ry="19" transform="rotate(-45 70 70)"/><ellipse cx="70" cy="30" rx="12" ry="19" transform="rotate(45 70 30)"/><ellipse cx="30" cy="70" rx="12" ry="19" transform="rotate(45 30 70)"/></g><circle cx="50" cy="50" r="13" fill="#F1CA65"/><circle cx="53" cy="47" r="5" fill="#E9965A"/></symbol>
+  <symbol id="tulip" viewBox="0 0 80 160"><path d="M40 70C40 100 38 130 40 158" stroke="#85BA6C" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M40 128C22 120 10 100 8 84c18 4 30 22 32 44z" fill="#85BA6C"/><path d="M40 112c14-10 28-28 30-46-16 6-28 24-30 46z" fill="#85BA6C"/><path d="M14 22l12 14L40 8l14 28 12-14c4 30-6 50-26 50S10 52 14 22z" fill="currentColor"/></symbol>
+  <symbol id="cloud" viewBox="0 0 120 70"><path d="M22 62C8 62 2 52 6 42c3-8 12-11 19-8 2-14 14-24 28-22 9 1 15 6 18 13 4-5 11-8 18-6 11 3 16 13 13 22 9 1 14 8 13 14-1 5-6 7-12 7z" fill="#fff" stroke="#E4EEF2" stroke-width="2"/></symbol>
+  <symbol id="i-say" viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-ok" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7.5 12.5l3 3 6-6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-no" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.5 8.5l7 7M15.5 8.5l-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="i-arr" viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v15M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="4.5" cy="6" r="1.5" fill="currentColor"/><circle cx="4.5" cy="12" r="1.5" fill="currentColor"/><circle cx="4.5" cy="18" r="1.5" fill="currentColor"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4.5 20c1.2-4 4.2-6 7.5-6s6.3 2 7.5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 10h17M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M8 14h2M12 14h2M16 14h0M8 17h2M12 17h2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.4-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.6-7.5 10-7.5 10z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7.5 12h2.5l1.2-2 1.6 4 1.2-2h2.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8-7.5 9.5-4.3-1.5-7.5-4.9-7.5-9.5V6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5.5h16a1 1 0 0 1 1 1V16a1 1 0 0 1-1 1h-9l-5 4v-4H4a1 1 0 0 1-1-1V6.5a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7.5 10h9M7.5 13h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M4 7.5h15a1.5 1.5 0 0 1 1.5 1.5v9A1.5 1.5 0 0 1 19 19.5H5A1.5 1.5 0 0 1 3.5 18V6.5A2 2 0 0 1 5.5 4.5H17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15.5 12h5v4h-5a2 2 0 0 1 0-4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="15.5" r="1.6" fill="currentColor"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h8l5 5v12a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M14 3v5h5M8.5 13h7M8.5 16.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2 2A16 16 0 0 1 4.5 5.5a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+
+  <symbol id="il-pass" viewBox="0 0 100 100"><rect x="24" y="12" width="52" height="76" rx="8" fill="#65A8C8" stroke="#1F1B1A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><rect x="30" y="18" width="40" height="64" rx="4" fill="none" stroke="#F1CA65" stroke-width="2"/><circle cx="50" cy="44" r="13" fill="#F1CA65" stroke="#1F1B1A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M37 44h26M50 31c-6 8-6 18 0 26M50 31c6 8 6 18 0 26" fill="none" stroke="#1F1B1A" stroke-width="2"/><path d="M38 66h24M42 72h16" stroke="#FFFAF0" stroke-width="3" stroke-linecap="round"/></symbol>
+  <symbol id="il-doc" viewBox="0 0 100 100"><path d="M24 10h38l14 14v66H24z" fill="#FFFAF0" stroke="#1F1B1A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M62 10v14h14" fill="#FFB8C7" stroke="#1F1B1A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M33 34h30M33 44h34M33 54h22" stroke="#7FC4DF" stroke-width="4" stroke-linecap="round"/><circle cx="64" cy="72" r="15" fill="none" stroke="#EA6C86" stroke-width="4"/><path d="M57 72l5 5 9-10" fill="none" stroke="#EA6C86" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="il-oops" viewBox="0 0 100 100"><path d="M24 10h38l14 14v66H24z" fill="#FFFAF0" stroke="#1F1B1A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M33 34h30M33 44h34M33 54h22" stroke="#FFB8C7" stroke-width="4" stroke-linecap="round"/><circle cx="64" cy="72" r="16" fill="#EA6C86" stroke="#1F1B1A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M58 66l12 12M70 66L58 78" stroke="#fff" stroke-width="4" stroke-linecap="round"/></symbol>
+  <symbol id="il-chat" viewBox="0 0 100 100"><path d="M12 18h50a6 6 0 0 1 6 6v24a6 6 0 0 1-6 6H34l-12 10V54H12a6 6 0 0 1-6-6V24a6 6 0 0 1 6-6z" fill="#EA6C86" stroke="#1F1B1A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="24" cy="36" r="3.5" fill="#fff"/><circle cx="37" cy="36" r="3.5" fill="#fff"/><circle cx="50" cy="36" r="3.5" fill="#fff"/><path d="M44 50h42a6 6 0 0 1 6 6v18a6 6 0 0 1-6 6h-6v10L68 80H44a6 6 0 0 1-6-6V56a6 6 0 0 1 6-6z" fill="#7FC4DF" stroke="#1F1B1A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M50 62h30M50 70h18" stroke="#1F1B1A" stroke-width="3" stroke-linecap="round"/></symbol>
+  <symbol id="il-blocks" viewBox="0 0 100 100"><rect x="8" y="54" width="36" height="34" rx="8" fill="#65A8C8" stroke="#1F1B1A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><rect x="48" y="54" width="22" height="34" rx="8" fill="#F1CA65" stroke="#1F1B1A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><rect x="74" y="54" width="18" height="34" rx="7" fill="#85BA6C" stroke="#1F1B1A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><rect x="30" y="14" width="40" height="34" rx="8" fill="#EA6C86" stroke="#1F1B1A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M50 22v18M41 31h18" stroke="#fff" stroke-width="4" stroke-linecap="round"/></symbol>
+  <symbol id="il-star" viewBox="0 0 100 100"><path d="M50 10l11 23 25 3-18 17 5 25-23-12-23 12 5-25-18-17 25-3z" fill="#F1CA65" stroke="#1F1B1A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="42" cy="46" r="3" fill="#1F1B1A"/><circle cx="58" cy="46" r="3" fill="#1F1B1A"/><path d="M43 55c4 4 10 4 14 0" fill="none" stroke="#1F1B1A" stroke-width="3" stroke-linecap="round"/><path d="M84 12v10M79 17h10M14 70v8M10 74h8" stroke="#EA6C86" stroke-width="3" stroke-linecap="round"/></symbol>
+  <symbol id="il-pen" viewBox="0 0 100 100"><rect x="18" y="14" width="56" height="74" rx="8" fill="#FFFAF0" stroke="#1F1B1A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M28 32l5 5 9-10M28 52l5 5 9-10" fill="none" stroke="#85BA6C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M48 33h16M48 53h16" stroke="#7FC4DF" stroke-width="4" stroke-linecap="round"/><path d="M70 88l-6-4 22-34 6 4z" fill="#F1CA65" stroke="#1F1B1A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M64 84l-2 8 8-4" fill="#EA6C86" stroke="#1F1B1A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+  <symbol id="il-cal" viewBox="0 0 100 100"><rect x="14" y="18" width="72" height="68" rx="12" fill="#FFFAF0" stroke="#1F1B1A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M14 30a12 12 0 0 1 12-12h48a12 12 0 0 1 12 12v8H14z" fill="#EA6C86" stroke="#1F1B1A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M32 12v14M68 12v14" stroke="#1F1B1A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><text x="50" y="76" text-anchor="middle" font-family="Rubik" font-weight="700" font-size="34" fill="#1F1B1A">5</text></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3.5 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-blocks" viewBox="0 0 24 24"><rect x="3" y="12" width="8" height="8" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="13" y="12" width="8" height="8" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="8" y="3" width="8" height="8" rx="2" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 8h14l-3-3M20 16H6l3 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-ring" viewBox="0 0 24 24"><circle cx="9" cy="14" r="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="15" cy="14" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 4h4l-2 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-sort" viewBox="0 0 24 24"><path d="M4 6h10M4 12h7M4 18h4M18 5v14M15 16l3 3 3-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c-3 3.5-3 14.5 0 18M12 3c3 3.5 3 14.5 0 18" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-baby" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 8.5h.01M14 8.5h.01M10.5 11c.8.6 2.2.6 3 0M6 21c.8-3 3.2-5 6-5s5.2 2 6 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 4v16M7 20h10M5 7h14M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-brief" viewBox="0 0 24 24"><rect x="3" y="7.5" width="18" height="12.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 7.5V5.5a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 15 5.5v2M3 13h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M11.2 11.8L19 4M16 7l2.5 2.5M14 9l2 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-news" viewBox="0 0 24 24"><path d="M4 5h13v13.5a1.5 1.5 0 0 0 1.5 1.5H5.5A1.5 1.5 0 0 1 4 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M17 9h3v9.5a1.5 1.5 0 0 1-3 0M7.5 9h6M7.5 12.5h6M7.5 16h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5zM12 6.5v13" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-map" viewBox="0 0 24 24"><path d="M3.5 6.5l5.5-2 6 2 5.5-2v13l-5.5 2-6-2-5.5 2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 4.5v13M15 6.5v13" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-cards" viewBox="0 0 24 24"><rect x="7" y="3.5" width="13" height="16" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 7.5v11A2.5 2.5 0 0 0 6.5 21H15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M10.5 9h6M10.5 12.5h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-bot" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="11.5" rx="3.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 8V4.5M9.5 4.5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="9" cy="13.5" r="1.5" fill="currentColor"/><circle cx="15" cy="13.5" r="1.5" fill="currentColor"/><path d="M2 12.5v3M22 12.5v3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 4v16h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 16v-4M12 16V8M16 16v-6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+  <symbol id="i-pencil" viewBox="0 0 24 24"><path d="M4 20l1-4.5L16 4.5a2.1 2.1 0 0 1 3 3L8 18.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M14 6.5l3 3" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4.5c3-1.5 5 1.5 8 0s4-1 6 0v8c-2-1-3-1.5-6 0s-5-1.5-8 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></symbol>
+  <symbol id="i-ear" viewBox="0 0 24 24"><path d="M7 9a5 5 0 0 1 10 0c0 3-3 4-3 7a3 3 0 0 1-5.5 1.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M10 9.5a2 2 0 0 1 4 0c0 1-1 1.5-1.5 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-hourglass" viewBox="0 0 24 24"><path d="M6.5 3.5h11M6.5 20.5h11M8 3.5c0 5 8 5 8 8.5s-8 3.5-8 8.5M16 3.5c0 5-8 5-8 8.5s8 3.5 8 8.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3.5" y="9" width="17" height="11.5" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2.5 9h19M12 9v11.5M12 9C10 5 6.5 5 6.5 7S9 9 12 9zM12 9c2-4 5.5-4 5.5-2S15 9 12 9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+
+  <symbol id="il-clock" viewBox="0 0 100 100"><circle cx="50" cy="54" r="34" fill="#FFFAF0" stroke="#1F1B1A" stroke-width="3"/><circle cx="50" cy="54" r="26" fill="none" stroke="#FFB8C7" stroke-width="3" stroke-dasharray="4 7"/><path d="M50 54V34M50 54l14 8" stroke="#1F1B1A" stroke-width="4" stroke-linecap="round"/><circle cx="50" cy="54" r="4" fill="#EA6C86"/><path d="M28 18l-10 8M72 18l10 8" stroke="#1F1B1A" stroke-width="4" stroke-linecap="round"/><path d="M50 54a20 20 0 0 1 19-14" fill="none" stroke="#85BA6C" stroke-width="6" stroke-linecap="round"/></symbol>
+  <symbol id="il-plane" viewBox="0 0 100 100"><path d="M10 58l70-34c6-3 12 3 8 8L48 82l-6-20z" fill="#7FC4DF" stroke="#1F1B1A" stroke-width="3" stroke-linejoin="round"/><path d="M42 62l46-30" stroke="#1F1B1A" stroke-width="3" stroke-linecap="round"/><path d="M42 62l-2 18 10-10" fill="#F1CA65" stroke="#1F1B1A" stroke-width="3" stroke-linejoin="round"/><path d="M14 80c8-2 14-8 18-14" fill="none" stroke="#EA6C86" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 6"/></symbol>
+  <symbol id="il-map" viewBox="0 0 100 100"><path d="M10 24l26-10 28 10 26-10v62l-26 10-28-10-26 10z" fill="#FFFAF0" stroke="#1F1B1A" stroke-width="3" stroke-linejoin="round"/><path d="M36 14v62M64 24v62" stroke="#1F1B1A" stroke-width="3"/><path d="M20 66c10-4 12-18 24-18s14 10 24 6 10-18 18-20" fill="none" stroke="#EA6C86" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 7"/><circle cx="20" cy="66" r="5" fill="#85BA6C" stroke="#1F1B1A" stroke-width="2.5"/><path d="M84 22c0 6-6 12-6 12s-6-6-6-12a6 6 0 0 1 12 0z" fill="#F1CA65" stroke="#1F1B1A" stroke-width="2.5"/></symbol>
+</svg>
+
+<div class="prog" aria-hidden="true"><i id="prog"></i></div>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#hero" aria-label="have done, в начало"><span lang="en">have</span><i lang="en">done</i></a>
+  <button class="navb" id="navOpen" type="button" aria-haspopup="dialog" aria-controls="navDl"><svg width="20" height="20" aria-hidden="true"><use href="#i-list"/></svg>Содержание</button>
+</div></header>
+<div class="nav-dl" id="navDl" role="dialog" aria-modal="true" aria-label="Содержание">
+  <nav class="nav-p" id="navP">
+    <div class="nav-h"><h3>Содержание</h3><button class="x" id="navClose" type="button" aria-label="Закрыть"><svg width="20" height="20" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+    <a href="#chto"><b>1</b>Что это за время</a>
+    <a href="#zachem"><b>2</b>Зачем оно тебе</a>
+    <a href="#kak"><b>3</b>Как образуется</a>
+    <a href="#oshibki"><b>4</b>Где спотыкаются</a>
+    <a href="#iskl"><b>5</b>Исключения</a>
+    <a href="#itog"><b>6</b>Итог</a>
+    <a href="#test"><b>7</b>Упражнения</a>
+    <a href="#platform"><b>8</b>Dias English</a>
+  </nav>
+</div>
+
+<main>
+<section class="hero scal" id="hero"><div class="wrap hero-g">
+  <div>
+    <h1>Present Perfect <span class="sc">прошлое, которое ещё не закончилось</span></h1>
+    <p class="lead">Первая неделя в Риме. Одногруппница из Милана спрашивает:</p>
+    <div class="ex" data-say="How long have you been in Rome?"><div class="tt"><span class="tr" lang="en">How long <span class="w"><i class="a">have</i></span> you <span class="w"><i class="a2">been</i></span> in Rome?</span><span class="ru">Сколько ты уже в Риме?</span></div></div>
+    <p class="lead">Я отвечаю: <b lang="en">I am in Rome one week</b>.</p>
+    <p class="lead">Она улыбается. Вежливо. Итальянцы вообще вежливые, когда ты ошибаешься.</p>
+    <div class="wordb" id="heroWord" aria-label="have плюс третья форма глагола равно I have lived">
+      <span class="blk" lang="en">have</span><span class="blk pl">+</span><span class="blk a">V3</span><span class="blk pl">=</span><span class="blk res" lang="en">I have lived</span>
+    </div>
+    <p class="cap">have плюс третья форма глагола. Вся конструкция в одной строке. Дальше разберём, когда она нужна и когда её не ждут.</p>
+    <div class="btns mt"><a class="btn yel" href="#chto">Начать разбор<svg aria-hidden="true"><use href="#i-down"/></svg></a><a class="btn blue" href="#test">Сразу к упражнениям</a></div>
+    <p class="note">Подходит с уровня A2. Каждый пример можно послушать: кнопка с динамиком справа. Озвучка британская, если такой голос есть в твоём браузере.</p>
+  </div>
+  <div class="hero-art">
+    <div class="fr cp-fl rv"><img src="media/dias-window-book.webp" alt="Диас с книгой у окна, за окном вечерний Рим" width="900" height="675" style="object-position:74% 40%"></div>
+    <svg class="deco fl1" style="left:-6px;top:4%;width:74px;height:74px" aria-hidden="true"><use href="#daisy"/></svg>
+    <svg class="deco fl2" style="right:-4px;bottom:6%;width:58px;height:58px" aria-hidden="true"><use href="#daisy"/></svg>
+    <svg class="deco cl1" style="right:6%;top:-2%;width:110px;height:64px" aria-hidden="true"><use href="#cloud"/></svg>
+  </div>
+</div></section>
+
+<div class="ribbon " aria-hidden="true"><div class="tr8"><span lang="en">have been<svg aria-hidden="true"><use href="#daisy"/></svg></span><span lang="en">since<svg aria-hidden="true"><use href="#daisy"/></svg></span><span lang="en">for<svg aria-hidden="true"><use href="#daisy"/></svg></span><span lang="en">already<svg aria-hidden="true"><use href="#daisy"/></svg></span><span lang="en">yet<svg aria-hidden="true"><use href="#daisy"/></svg></span><span lang="en">just<svg aria-hidden="true"><use href="#daisy"/></svg></span><span lang="en">ever<svg aria-hidden="true"><use href="#daisy"/></svg></span><span lang="en">never<svg aria-hidden="true"><use href="#daisy"/></svg></span><span lang="en">have been<svg aria-hidden="true"><use href="#daisy"/></svg></span><span lang="en">since<svg aria-hidden="true"><use href="#daisy"/></svg></span><span lang="en">for<svg aria-hidden="true"><use href="#daisy"/></svg></span><span lang="en">already<svg aria-hidden="true"><use href="#daisy"/></svg></span><span lang="en">yet<svg aria-hidden="true"><use href="#daisy"/></svg></span><span lang="en">just<svg aria-hidden="true"><use href="#daisy"/></svg></span><span lang="en">ever<svg aria-hidden="true"><use href="#daisy"/></svg></span><span lang="en">never<svg aria-hidden="true"><use href="#daisy"/></svg></span></div></div>
+<!-- 1 -->
+<section id="chto"><svg class="fd " data-s="-40" style="right:2%;top:40px;width:54px;height:54px" aria-hidden="true"><use href="#daisy"/></svg><svg class="fd sway" data-s="60" style="left:-6px;top:38%;width:44px;height:88px" aria-hidden="true" color="#FFB8C7"><use href="#tulip"/></svg><svg class="fd " data-s="-70" style="right:-10px;top:62%;width:110px;height:64px" aria-hidden="true"><use href="#cloud"/></svg><div class="wrap">
+  <div class="hh"><h2>Что это: <span class="sc">прошлое, которое ещё здесь</span></h2><span class="stk bob" aria-hidden="true"><svg><use href="#il-clock"/></svg></span></div>
+  <div class="narrow">
+    <p class="lead">В русском прошедшее время одно. Сделал, был, жил.</p>
+    <p>В английском их два: <b lang="en">I did</b> и <b lang="en">I have done</b>.</p>
+    <p>Оказывается, разница в том, куда смотрит говорящий. Past Simple смотрит туда, в прошлое. Present Perfect смотрит сюда: что из прошлого есть у меня сейчас.</p>
+  </div>
+  <div class="grid g3 mt" id="paths">
+    <div class="card p path rv"><span class="big"><span class="count" data-to="1">1</span></span><h3>Опыт</h3><span class="tag" lang="en">ever, never</span><p>Было когда-то в жизни. Когда именно, неважно.</p><p class="pex" lang="en">I've been to London.</p></div>
+    <div class="card path b rv"><span class="big"><span class="count" data-to="2">2</span></span><h3>Длится до сейчас</h3><span class="tag" lang="en">for, since</span><p>Началось в прошлом и до сих пор не закончилось.</p><p class="pex" lang="en">I've lived here for a year.</p></div>
+    <div class="card g path g rv"><span class="big"><span class="count" data-to="3">3</span></span><h3>Результат сейчас</h3><span class="tag" lang="en">just, already, yet</span><p>Сделано в прошлом, а видно сейчас.</p><p class="pex" lang="en">I've lost my keys.</p></div>
+  </div>
+  <div class="panel on-yel mt2 narrow rv">
+    <h3>Деталь, которую любят пропускать</h3>
+    <p>В Present Perfect не бывает вчера. Не бывает <span lang="en">last week</span>, <span lang="en">in 2019</span>, <span lang="en">two days ago</span>.</p>
+    <p>Назвал точное время в прошлом, и всё. Нужен Past Simple.</p>
+    <p style="margin:0">Мне это однажды объяснили на полях эссе. Без слов. Красной ручкой. <span lang="en">have</span> был зачёркнут очень аккуратно.</p>
+  </div>
+
+  <div class="two r mt2">
+    <div class="sticky-art">
+      <div class="fr cp-ar" style="--fc:var(--blue);--fi:var(--pink2)"><img src="media/dias-laptop.webp" alt="Диас за ноутбуком у окна вечером" width="675" height="900" style="object-position:50% 70%"></div>
+      <span class="stamp" id="stamp" lang="en">DONE</span>
+      <p class="cap" style="text-align:center;margin-top:12px">Шесть слов-маячков. Увидела одно, вспоминай про <span lang="en">have</span>.</p>
+    </div>
+    <div>
+      <h3>Слова-маячки <span class="sc">для Present Perfect</span></h3>
+      <p>Есть слова, которые почти всегда тянут за собой <span lang="en">have</span>. Не на сто процентов, но очень часто.</p>
+      <p>Вот шесть главных. Листай вниз, и цепочка соберётся сама.</p>
+      <div class="steps mt" id="steps">
+        <i class="ln" aria-hidden="true"></i>
+        <div class="st"><span class="n">1</span><b lang="en">ever</b><small>Когда-нибудь. В вопросах про опыт: <span lang="en">Have you ever tried it?</span></small></div>
+        <div class="st"><span class="n">2</span><b lang="en">never</b><small>Никогда. Отрицание уже внутри: <span lang="en">I've never seen snow.</span></small></div>
+        <div class="st"><span class="n">3</span><b lang="en">already</b><small>Уже. Раньше, чем ждали: <span lang="en">I've already paid.</span></small></div>
+        <div class="st"><span class="n">4</span><b lang="en">yet</b><small>Уже или ещё не. Только в вопросах и отрицаниях: <span lang="en">I haven't decided yet.</span></small></div>
+        <div class="st"><span class="n">5</span><b lang="en">just</b><small>Только что. Минуту назад: <span lang="en">She's just left.</span></small></div>
+        <div class="st"><span class="n">6</span><b lang="en">for, since</b><small>Сколько длится и с какого момента: <span lang="en">for a year, since May.</span></small></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mt2">
+    <h3>Где оно встречается: <span class="sc">восемь ситуаций</span></h3>
+    <p class="narrow">Present Perfect живёт там, где ты рассказываешь о себе сейчас. Поэтому его так много на собеседованиях, экзаменах и в письмах.</p>
+    <div class="conds mt" id="conds">
+      <div class="cond rv"><span class="ic"><svg aria-hidden="true"><use href="#i-brief"/></svg></span><p>Собеседование: опыт работы.<small lang="en">I've worked in sales for three years.</small></p></div>
+      <div class="cond rv"><span class="ic"><svg aria-hidden="true"><use href="#i-doc"/></svg></span><p>Резюме и сопроводительное письмо.<small lang="en">I have managed a team of five.</small></p></div>
+      <div class="cond rv"><span class="ic"><svg aria-hidden="true"><use href="#i-home"/></svg></span><p>Переезд: сколько живёшь на новом месте.<small lang="en">I've lived here since September.</small></p></div>
+      <div class="cond rv"><span class="ic"><svg aria-hidden="true"><use href="#i-key"/></svg></span><p>Потеря. Ключей нет сейчас.<small lang="en">I've lost my keys.</small></p></div>
+      <div class="cond rv"><span class="ic"><svg aria-hidden="true"><use href="#i-news"/></svg></span><p>Новости. Что изменилось к этому дню.<small lang="en">Prices have gone up again.</small></p></div>
+      <div class="cond rv"><span class="ic"><svg aria-hidden="true"><use href="#i-mail"/></svg></span><p>Деловое письмо с вложением.<small lang="en">I have attached my CV.</small></p></div>
+      <div class="cond rv"><span class="ic"><svg aria-hidden="true"><use href="#i-globe"/></svg></span><p>Путешествия и опыт.<small lang="en">Have you ever been to Japan?</small></p></div>
+      <div class="cond rv"><span class="ic"><svg aria-hidden="true"><use href="#i-star"/></svg></span><p>Первый раз в жизни.<small lang="en">It's the first time I've tried sushi.</small></p></div>
+    </div>
+  </div>
+
+  <div class="two mt2">
+    <div>
+      <div class="hh"><h3 style="flex:1;margin:0">for и since: <span class="sc">срок или точка</span></h3><span class="stk bob" aria-hidden="true" style="width:72px;height:72px"><svg style="width:54px;height:54px"><use href="#il-cal"/></svg></span></div>
+      <p><b lang="en">for</b> отвечает на вопрос "сколько". <b lang="en">since</b> отвечает на вопрос "с какого момента".</p>
+      <p>Обе про одно и то же время. Просто <span lang="en">for</span> меряет линейкой, а <span lang="en">since</span> ставит флажок.</p>
+      <div class="card y mt"><p><b>Шпаргалка из русского.</b> Русское "уже N лет" почти всегда <span lang="en">for</span>. Русское "с такого-то" почти всегда <span lang="en">since</span>.</p><p style="margin:0"><span lang="en">for two hours, for ages, for a long time</span>. <span lang="en">since Monday, since 2024, since I was a child</span>.</p></div>
+    </div>
+    <div class="tl" id="tl">
+      <p class="cap" style="margin:0">Одна история, два способа сказать</p>
+      <div class="tl-bar" aria-hidden="true"><div><i></i><span>1</span></div><div><i></i><span>2</span></div><div><i></i><span>3</span></div><div><i></i><span>4</span></div><div><i></i><span>5</span></div></div>
+      <div class="tl-now"><span lang="en">since 2021</span><span lang="en">now</span></div>
+      <div class="tl-ab" id="tlAb"><b class="d" lang="en">for 5 years</b><span><span lang="en">I've lived here for five years.</span> Или: <span lang="en">I've lived here since 2021.</span> Смысл один, взгляд разный.</span></div>
+    </div>
+  </div>
+
+  <div class="two r mt2">
+    <div class="sticky-art">
+      <div class="fr cp-gh" style="--fc:var(--pink);--fi:var(--yel)"><img src="media/dias-colosseum.webp" alt="Диас на площади перед Колизеем" width="675" height="900" style="object-position:50% 35%"></div>
+      <p class="cap" style="text-align:center;margin-top:12px">Колизей. <span lang="en">I've been here.</span> И, судя по фото, ещё вернусь.</p>
+    </div>
+    <div>
+      <div class="hh"><h3 style="flex:1;margin:0">been или gone: <span class="sc">вернулся ли он</span></h3><span class="stk bob" aria-hidden="true" style="width:72px;height:72px"><svg style="width:54px;height:54px"><use href="#il-plane"/></svg></span></div>
+      <p>У глагола <span lang="en">go</span> в Present Perfect две формы. Обе правильные. Смысл у них разный.</p>
+      <div class="ex" data-say="She has gone to London."><div class="tt"><span class="tr" lang="en">She <span class="w"><i class="a">has</i></span> <span class="w"><i class="a2">gone</i></span> to London.</span><span class="ru">Она уехала в Лондон. Сейчас она там.</span></div></div>
+      <div class="ex" data-say="She has been to London."><div class="tt"><span class="tr" lang="en">She <span class="w"><i class="a">has</i></span> <span class="w"><i class="a2">been</i></span> to London.</span><span class="ru">Она была в Лондоне. Съездила и вернулась.</span></div></div>
+      <p><b lang="en">been</b>: побывал и вернулся. <b lang="en">gone</b>: уехал и пока там.</p>
+      <details class="dd"><summary><span class="sl"><svg aria-hidden="true"><use href="#i-user"/></svg>Где Анна?</span><svg aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="dc"><p><span lang="en">Where's Anna? She's gone to the shop.</span> Анны нет, она в магазине.</p><p style="margin:0">Скажешь <span lang="en">She's been to the shop</span>, и Анна уже стоит рядом с пакетами.</p></div></details>
+      <p class="mt">После <span lang="en">been</span> про места ставят <span lang="en">to</span>: <span lang="en">been to Paris</span>. Не <span lang="en">in</span>, хотя по-русски "была в Париже".</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- 2 -->
+<section id="zachem" class="on-blue scal scal-t" style="margin:40px 0"><div class="wrap">
+  <div class="hh"><h2>Зачем оно тебе: <span class="sc">говорить о себе</span></h2><span class="stk bob" aria-hidden="true"><svg><use href="#il-chat"/></svg></span></div>
+  <div class="two">
+    <div>
+      <p class="lead" style="color:#fff">Учебник называет его временем. Я называю его временем для разговора о себе.</p>
+      <p>Кто ты, что умеешь, что уже успела, сколько живёшь там, где живёшь. Всё это Present Perfect.</p>
+    </div>
+    <div>
+      <p>На собеседовании его ждут. На IELTS Speaking его ждут. В письме рекрутеру его ждут.</p>
+      <p>Оно не самое сложное. Оно самое непривычное: в русском такой формы нет, и рука сама пишет Past Simple.</p>
+      <p><b>Учебник объясняет время. Разговор проверяет, видишь ли ты "сейчас".</b></p>
+    </div>
+  </div>
+  <div class="checks">
+    <div class="chk rv"><span class="ic"><svg aria-hidden="true"><use href="#i-star"/></svg></span><span><b>Опыт</b><br>что было в жизни</span></div>
+    <div class="chk rv"><span class="ic" style="background:var(--green)"><svg aria-hidden="true"><use href="#i-hourglass"/></svg></span><span><b>Срок</b><br>сколько это длится</span></div>
+    <div class="chk rv"><span class="ic" style="background:var(--blue2)"><svg aria-hidden="true"><use href="#i-ok"/></svg></span><span><b>Результат</b><br>что изменилось</span></div>
+  </div>
+  <h3 class="mt">Шесть фраз <span class="sc">о себе</span></h3>
+  <p>Скажи вслух. Потом подставь свои слова.</p>
+  <div class="grid g2">
+    <div>
+      <div class="ex" data-say="I've lived here for two years."><div class="tt"><span class="tr" lang="en">I<span class="w"><i class="a">'ve</i></span> <span class="w"><i class="a2">lived</i></span> here <span class="w"><i class="r">for</i></span> two years.</span><span class="ru">Живу здесь два года.</span></div></div>
+      <div class="ex" data-say="I've never been to London."><div class="tt"><span class="tr" lang="en">I<span class="w"><i class="a">'ve</i></span> never <span class="w"><i class="a2">been</i></span> to London.</span><span class="ru">Никогда не была в Лондоне.</span></div></div>
+      <div class="ex" data-say="Have you ever tried Italian coffee?"><div class="tt"><span class="tr" lang="en"><span class="w"><i class="a">Have</i></span> you ever <span class="w"><i class="a2">tried</i></span> Italian coffee?</span><span class="ru">Ты когда-нибудь пробовал итальянский кофе?</span></div></div>
+    </div>
+    <div>
+      <div class="ex" data-say="I've just finished my essay."><div class="tt"><span class="tr" lang="en">I<span class="w"><i class="a">'ve</i></span> just <span class="w"><i class="a2">finished</i></span> my essay.</span><span class="ru">Только что дописала эссе.</span></div></div>
+      <div class="ex" data-say="I haven't decided yet."><div class="tt"><span class="tr" lang="en">I <span class="w"><i class="a">haven't</i></span> <span class="w"><i class="a2">decided</i></span> yet.</span><span class="ru">Я ещё не решила.</span></div></div>
+      <div class="ex" data-say="Sorry, I've forgotten your name."><div class="tt"><span class="tr" lang="en">Sorry, I<span class="w"><i class="a">'ve</i></span> <span class="w"><i class="a2">forgotten</i></span> your name.</span><span class="ru">Простите, я забыла ваше имя. <em>Честнее, чем угадывать.</em></span></div></div>
+    </div>
+  </div>
+
+  <h3 class="mt2">Переверни <span class="sc">и проверь</span></h3>
+  <p>Спереди вопрос, который тебе зададут. Подумай, как ответишь. Потом переверни.</p>
+  <div class="flips" id="flips">
+    <div class="flip rv" tabindex="0" role="button" aria-pressed="false"><div class="fi"><div class="fa"><span class="fq" lang="en">How long have you lived here?</span><span>Сколько ты здесь живёшь?</span><span class="hint"><svg width="18" height="18" aria-hidden="true"><use href="#i-arr"/></svg>Нажми, чтобы перевернуть</span></div><div class="fb"><b lang="en">I've lived here since September.</b><div class="row2"><span>Живу здесь с сентября.</span><button class="say" type="button" data-say="I've lived here since September." aria-label="Озвучить"><svg aria-hidden="true"><use href="#i-say"/></svg></button></div></div></div></div>
+    <div class="flip rv" tabindex="0" role="button" aria-pressed="false"><div class="fi"><div class="fa"><span class="fq" lang="en">Have you ever been abroad?</span><span>Была когда-нибудь за границей?</span><span class="hint"><svg width="18" height="18" aria-hidden="true"><use href="#i-arr"/></svg>Нажми, чтобы перевернуть</span></div><div class="fb"><b lang="en">Yes, I've been to Italy twice.</b><div class="row2"><span>Да, дважды была в Италии.</span><button class="say" type="button" data-say="Yes, I've been to Italy twice." aria-label="Озвучить"><svg aria-hidden="true"><use href="#i-say"/></svg></button></div></div></div></div>
+    <div class="flip rv" tabindex="0" role="button" aria-pressed="false"><div class="fi"><div class="fa"><span class="fq" lang="en">What have you done today?</span><span>Что ты сегодня успела?</span><span class="hint"><svg width="18" height="18" aria-hidden="true"><use href="#i-arr"/></svg>Нажми, чтобы перевернуть</span></div><div class="fb"><b lang="en">I've finished my report.</b><div class="row2"><span>Дописала отчёт.</span><button class="say" type="button" data-say="I've finished my report." aria-label="Озвучить"><svg aria-hidden="true"><use href="#i-say"/></svg></button></div></div></div></div>
+    <div class="flip rv" tabindex="0" role="button" aria-pressed="false"><div class="fi"><div class="fa"><span class="fq" lang="en">Have you finished the project yet?</span><span>Проект уже закончила?</span><span class="hint"><svg width="18" height="18" aria-hidden="true"><use href="#i-arr"/></svg>Нажми, чтобы перевернуть</span></div><div class="fb"><b lang="en">Not yet. I've done half.</b><div class="row2"><span>Ещё нет. Сделала половину.</span><button class="say" type="button" data-say="Not yet. I've done half." aria-label="Озвучить"><svg aria-hidden="true"><use href="#i-say"/></svg></button></div></div></div></div>
+    <div class="flip rv" tabindex="0" role="button" aria-pressed="false"><div class="fi"><div class="fa"><span class="fq" lang="en">How long have you known each other?</span><span>Сколько вы знакомы?</span><span class="hint"><svg width="18" height="18" aria-hidden="true"><use href="#i-arr"/></svg>Нажми, чтобы перевернуть</span></div><div class="fb"><b lang="en">We've known each other for ten years.</b><div class="row2"><span>Знакомы десять лет.</span><button class="say" type="button" data-say="We've known each other for ten years." aria-label="Озвучить"><svg aria-hidden="true"><use href="#i-say"/></svg></button></div></div></div></div>
+    <div class="flip rv" tabindex="0" role="button" aria-pressed="false"><div class="fi"><div class="fa"><span class="fq">Вопрос пролетел мимо ушей</span><span>Собеседник ждёт. Ты не поняла ни слова.</span><span class="hint"><svg width="18" height="18" aria-hidden="true"><use href="#i-arr"/></svg>Нажми, чтобы перевернуть</span></div><div class="fb"><b lang="en">Sorry, could you say that again?</b><div class="row2"><span>Простите, можете повторить?</span><button class="say" type="button" data-say="Sorry, could you say that again?" aria-label="Озвучить"><svg aria-hidden="true"><use href="#i-say"/></svg></button></div></div></div></div>
+  </div>
+</div></section>
+
+<!-- 3 -->
+<section id="kak"><svg class="fd sway" data-s="50" style="right:0;top:120px;width:46px;height:92px" aria-hidden="true" color="#F1CA65"><use href="#tulip"/></svg><svg class="fd " data-s="-60" style="left:1%;top:30%;width:46px;height:46px" aria-hidden="true"><use href="#daisy"/></svg><svg class="fd " data-s="40" style="right:3%;top:58%;width:38px;height:38px" aria-hidden="true"><use href="#daisy"/></svg><svg class="fd sway" data-s="-40" style="left:0;top:78%;width:40px;height:80px" aria-hidden="true" color="#7FC4DF"><use href="#tulip"/></svg><div class="wrap">
+  <div class="hh"><h2>Как образуется: <span class="sc">have плюс третья форма</span></h2><span class="stk bob" aria-hidden="true"><svg><use href="#il-blocks"/></svg></span></div>
+  <div class="narrow">
+    <p class="lead">Present Perfect собирается из двух деталей.</p>
+    <p>Первая: <b lang="en">have</b>. Или <b lang="en">has</b>, если речь про <span lang="en">he, she, it</span>.</p>
+    <p>Вторая: третья форма глагола. Она же V3, она же <span lang="en">past participle</span>. Звучит страшно. На деле у половины глаголов она совпадает с прошедшим: <span lang="en">worked, lived, studied</span>.</p>
+    <p>Я долго думал, что <span lang="en">have</span> тут значит "иметь". Оказывается, тут он рабочая лошадка. Сам ничего не значит, но всё тащит.</p>
+  </div>
+  <div class="legend mt"><span><b style="background:var(--pinkD)"></b>have, has</span><span><b style="background:var(--greenD)"></b>третья форма, V3</span><span><b style="background:var(--blueD)"></b>for, since</span><span><b style="background:var(--yel)"></b>форма поменялась</span></div>
+
+  <div class="mt" id="bWrap">
+    <div class="stage" id="builder">
+      <div class="row" aria-hidden="true">
+        <span class="blk" id="bR" lang="en">I</span>
+        <span class="blk a" id="bA1" lang="en">ha<span class="ltr"><span class="k">ve</span><span class="gg">s</span></span></span>
+        <span class="blk a2" id="bA2" lang="en">lived</span>
+      </div>
+      <div class="stage-c" id="bCap" aria-live="polite"><b lang="en">I</b>: кто. Пока просто я.</div>
+      <div class="dots" id="bDots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+      <p class="vh">Шаги: I. Плюс have. Плюс lived, третья форма от live: I have lived. Подлежащее she: have меняется на has, she has lived.</p>
+    </div>
+    <div class="ex" data-say="She has lived in Rome since 2021."><div class="tt"><span class="tr" lang="en">She <span class="w"><i class="ch">has</i></span> <span class="w"><i class="a2">lived</i></span> in Rome <span class="w"><i class="r">since</i></span> 2021.</span><span class="ru">Она живёт в Риме с 2021 года.</span></div></div>
+  </div>
+
+  <div class="mt2">
+    <h3>Третья форма: <span class="sc">четыре пути</span></h3>
+    <p class="narrow">Правильные глаголы получают <b lang="en">-ed</b>. Неправильные живут как хотят. Выбери глагол.</p>
+    <div class="hm mt">
+      <div>
+        <div class="chips" id="hmChips">
+          <button class="chip on" type="button" data-w="work" data-v="worked" data-s="0" data-t="работать" lang="en">work</button>
+          <button class="chip" type="button" data-w="live" data-v="lived" data-s="1" data-t="жить" lang="en">live</button>
+          <button class="chip" type="button" data-w="study" data-v="studied" data-s="2" data-t="учиться" lang="en">study</button>
+          <button class="chip" type="button" data-w="go" data-v="gone" data-s="3" data-t="идти, ехать" lang="en">go</button>
+          <button class="chip" type="button" data-w="see" data-v="seen" data-s="3" data-t="видеть" lang="en">see</button>
+          <button class="chip" type="button" data-w="write" data-v="written" data-s="3" data-t="писать" lang="en">write</button>
+        </div>
+        <p class="cap mt">Неправильных глаголов в ходу около сотни. Самые частые ждут в таблице ниже, с озвучкой.</p>
+        <p>Совет, который мне бы пригодился раньше: учи тройками. <span class="w" lang="en"><i class="r">go</i></span>, <span lang="en">went</span>, <span class="w" lang="en"><i class="a2">gone</i></span>. Так вторая и третья форма не путаются.</p>
+      </div>
+      <div class="hm-out" aria-live="polite">
+        <div class="hm-word" id="hmWord" lang="en"></div>
+        <div class="hm-sfx" id="hmSfx"><span lang="en">+ed</span><span lang="en">+d</span><span lang="en">y→ied</span><span>своя</span></div>
+        <p class="hm-rule" id="hmRule"></p>
+        <button class="say" type="button" id="hmSay" aria-label="Озвучить слово"><svg aria-hidden="true"><use href="#i-say"/></svg></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="mt2">
+    <h3>Present Perfect <span class="sc">или Past Simple</span></h3>
+    <div class="narrow">
+      <p>Главный вопрос всей темы. Одна и та же жизнь, два времени.</p>
+      <p>Present Perfect: линия доходит до сейчас. Past Simple: линия оборвалась в прошлом.</p>
+      <p class="hl" style="display:inline-block">have + V3 = до сих пор. V2 = закончилось</p>
+    </div>
+    <div class="mt"><div class="seg" role="group" aria-label="Сравнить два времени"><button type="button" class="on" data-m="pp" aria-pressed="true" lang="en">I've lived in Rome for a year</button><button type="button" data-m="ps" aria-pressed="false" lang="en">I lived in Rome for a year</button></div></div>
+    <div class="dr" id="dr">
+      <svg viewBox="0 0 600 120" aria-hidden="true">
+        <line x1="20" y1="60" x2="580" y2="60" stroke="#E9DCC6" stroke-width="4" stroke-linecap="round"/>
+        <line x1="420" y1="22" x2="420" y2="98" stroke="#1F1B1A" stroke-width="2" stroke-dasharray="5 6"/>
+        <text x="420" y="16" text-anchor="middle" font-size="16" font-family="Rubik" fill="#1F1B1A">сейчас</text>
+        <text x="80" y="108" text-anchor="middle" font-size="16" font-family="Rubik" fill="#4A4342">год назад</text>
+        <circle cx="80" cy="60" r="10" fill="#85BA6C"/>
+        <path id="drLine" d="M80 60H540" stroke="#85BA6C" stroke-width="10" stroke-linecap="round" fill="none"/>
+        <path id="drHead" d="M530 44l22 16-22 16z" fill="#85BA6C"/>
+        <circle id="drStop" cx="300" cy="60" r="11" fill="#EA6C86" opacity="0"/>
+      </svg>
+      <div class="say-row"><b id="drTr" lang="en">I've lived in Rome for a year.</b><button class="say" type="button" id="drSay" data-say="I've lived in Rome for a year." aria-label="Озвучить"><svg aria-hidden="true"><use href="#i-say"/></svg></button></div>
+      <p id="drRu" style="text-align:center;margin:6px 0 0">Живу в Риме год. Приехал тогда, живу и сейчас.</p>
+    </div>
+    <div class="grid g3 mt">
+      <div class="ex" data-say="I've known her for ten years."><div class="tt"><span class="tr" lang="en">I<span class="w"><i class="a">'ve</i></span> <span class="w"><i class="a2">known</i></span> her <span class="w"><i class="r">for</i></span> ten years.</span><span class="ru">Знаю её десять лет.</span></div></div>
+      <div class="ex" data-say="She has worked here since March."><div class="tt"><span class="tr" lang="en">She <span class="w"><i class="a">has</i></span> <span class="w"><i class="a2">worked</i></span> here <span class="w"><i class="r">since</i></span> March.</span><span class="ru">Работает здесь с марта.</span></div></div>
+      <div class="ex" data-say="We've been friends for ages."><div class="tt"><span class="tr" lang="en">We<span class="w"><i class="a">'ve</i></span> <span class="w"><i class="a2">been</i></span> friends <span class="w"><i class="r">for</i></span> ages.</span><span class="ru">Дружим целую вечность.</span></div></div>
+    </div>
+    <p class="cap">Есть точная дата в прошлом? Тогда Past Simple, без вариантов.</p>
+    <div class="ex" data-say="She moved to Rome in 2021."><div class="tt"><span class="tr" lang="en">She moved to Rome in 2021.</span><span class="ru">Она переехала в Рим в 2021 году. Год назван, значит Past Simple.</span></div></div>
+  </div>
+
+  <div class="mt2">
+    <h3>В разговоре <span class="sc">have сжимается</span></h3>
+    <div class="narrow">
+      <p>Полное <span lang="en">I have</span> звучит как в учебнике. В живой речи от него остаётся апостроф и один звук.</p>
+      <p>Если ухо не ждёт сжатую форму, вопрос пролетает мимо. Поэтому послушай каждую карточку.</p>
+    </div>
+    <div class="dt mt" id="dt">
+      <div class="dtc"><div class="wd" lang="en">I <span class="sw"><span class="o">have</span><span class="n2" style="opacity:0">'ve</span></span></div><small>I've: звучит как "айв". Нажми на карточку, чтобы повторить.</small><button class="say" type="button" data-say="I've" aria-label="Озвучить" style="margin:10px auto 0"><svg aria-hidden="true"><use href="#i-say"/></svg></button></div>
+      <div class="dtc"><div class="wd" lang="en">she <span class="sw"><span class="o">has</span><span class="n2" style="opacity:0">'s</span></span></div><small>she's: так же сжимается <span lang="en">she is</span>. Отличишь по V3 после: <span lang="en">she's gone</span>.</small><button class="say" type="button" data-say="she's gone" aria-label="Озвучить" style="margin:10px auto 0"><svg aria-hidden="true"><use href="#i-say"/></svg></button></div>
+      <div class="dtc"><div class="wd" lang="en">have <span class="sw"><span class="o">not</span><span class="n2" style="opacity:0">n't</span></span></div><small>haven't: отрицание. Для <span lang="en">he, she, it</span> будет <span lang="en">hasn't</span>.</small><button class="say" type="button" data-say="haven't" aria-label="Озвучить" style="margin:10px auto 0"><svg aria-hidden="true"><use href="#i-say"/></svg></button></div>
+    </div>
+    <p class="mt">В письме по работе пиши полностью: <span lang="en">I have attached the file</span>. В чате с друзьями сжимай.</p>
+  </div>
+
+  <div class="mt2">
+    <h3>already, yet, just: <span class="sc">где они стоят</span></h3>
+    <div class="narrow">
+      <p>Три коротких слова, три разных места во фразе. <span lang="en">already</span> и <span lang="en">just</span> встают между <span lang="en">have</span> и V3. <span lang="en">yet</span> уходит в конец.</p>
+    </div>
+    <div class="grid g3 mt">
+      <div class="ex" data-say="I've already paid."><div class="tt"><span class="tr" lang="en">I<span class="w"><i class="a">'ve</i></span> <span class="w"><i class="r">already</i></span> <span class="w"><i class="a2">paid</i></span>.</span><span class="ru">Я уже заплатила.</span></div></div>
+      <div class="ex" data-say="Have you paid yet?"><div class="tt"><span class="tr" lang="en"><span class="w"><i class="a">Have</i></span> you <span class="w"><i class="a2">paid</i></span> <span class="w"><i class="r">yet</i></span>?</span><span class="ru">Ты уже заплатила? <span lang="en">yet</span> в конце вопроса.</span></div></div>
+      <div class="ex" data-say="She's just left."><div class="tt"><span class="tr" lang="en">She<span class="w"><i class="a">'s</i></span> <span class="w"><i class="r">just</i></span> <span class="w"><i class="a2">left</i></span>.</span><span class="ru">Она только что ушла.</span></div></div>
+    </div>
+    <div class="ex" data-say="I haven't paid yet."><div class="tt"><span class="tr" lang="en">I <span class="w"><i class="a">haven't</i></span> <span class="w"><i class="a2">paid</i></span> <span class="w"><i class="r">yet</i></span>.</span><span class="ru">Ещё не заплатила. В отрицании <span lang="en">yet</span> значит "ещё не".</span></div></div>
+  </div>
+
+  <div class="mt2">
+    <h3>Вопрос и отрицание: <span class="sc">have работает за всех</span></h3>
+    <div class="narrow">
+      <p>Никаких <span lang="en">do</span> и <span lang="en">did</span>. В вопросе <span lang="en">have</span> сам выходит вперёд. В отрицании сам берёт <span lang="en">not</span>.</p>
+      <p>Удобно. Одно слово, и вся грамматика вопроса готова.</p>
+    </div>
+    <div class="grid g3 mt">
+      <div class="ex" data-say="Have you seen it?"><div class="tt"><span class="tr" lang="en"><span class="w"><i class="a">Have</i></span> you <span class="w"><i class="a2">seen</i></span> it?</span><span class="ru">Ты это видела?</span></div></div>
+      <div class="ex" data-say="She hasn't called."><div class="tt"><span class="tr" lang="en">She <span class="w"><i class="a">hasn't</i></span> <span class="w"><i class="a2">called</i></span>.</span><span class="ru">Она не звонила.</span></div></div>
+      <div class="ex" data-say="Has he ever lied to you?"><div class="tt"><span class="tr" lang="en"><span class="w"><i class="a">Has</i></span> he ever <span class="w"><i class="a2">lied</i></span> to you?</span><span class="ru">Он когда-нибудь тебе врал?</span></div></div>
+    </div>
+  </div>
+
+  <div class="mt2" id="sovWrap">
+    <h3>Русский порядок <span class="sc">и английский</span></h3>
+    <div class="sov" id="sov">
+      <p class="lab" id="sovLab">Так спросишь по-русски</p>
+      <div class="line" id="sovLine" aria-hidden="true">
+        <span class="wc v" data-k="0" data-ru="" data-tr="Have"></span>
+        <span class="wc s" data-k="1" data-ru="Ты" data-tr="you">Ты</span>
+        <span class="wc o" data-k="2" data-ru="когда-нибудь" data-tr="ever">когда-нибудь</span>
+        <span class="wc v" data-k="3" data-ru="был" data-tr="been">был</span>
+        <span class="wc o" data-k="4" data-ru="в Лондоне?" data-tr="to London?">в Лондоне?</span>
+      </div>
+      <p class="stage-c" id="sovCap">Кто, когда-нибудь, глагол, где. Вопрос слышно только по интонации.</p>
+      <p class="vh">По-русски: Ты когда-нибудь был в Лондоне? По-английски: Have you ever been to London? have выходит вперёд, глагол в третьей форме.</p>
+    </div>
+    <div class="ex" data-say="Have you ever been to London?"><div class="tt"><span class="tr" lang="en"><span class="w"><i class="a">Have</i></span> you ever <span class="w"><i class="a2">been</i></span> to London?</span><span class="ru">Дословно: имеешь ты когда-нибудь побывавшим в Лондон? Хорошо, что дословно никто не переводит.</span></div></div>
+  </div>
+
+  <div class="mt2">
+    <h3>Неправильные глаголы: <span class="sc">шестнадцать главных</span></h3>
+    <table class="tbl" id="voc">
+      <thead><tr><th>Глагол</th><th>Вторая и третья форма</th><th>Значение</th><th><span class="vh">Озвучка</span></th></tr></thead>
+      <tbody>
+        <tr class="row"><td lang="en">be</td><td class="tr2" lang="en">was, were · <b>been</b></td><td class="mn">быть</td><td><button class="say" type="button" data-say="be, was, been" aria-label="Озвучить be"><svg aria-hidden="true"><use href="#i-say"/></svg></button></td></tr>
+        <tr class="row"><td lang="en">go</td><td class="tr2" lang="en">went · <b>gone</b></td><td class="mn">идти, ехать</td><td><button class="say" type="button" data-say="go, went, gone" aria-label="Озвучить go"><svg aria-hidden="true"><use href="#i-say"/></svg></button></td></tr>
+        <tr class="row"><td lang="en">have</td><td class="tr2" lang="en">had · <b>had</b></td><td class="mn">иметь</td><td><button class="say" type="button" data-say="have, had, had" aria-label="Озвучить have"><svg aria-hidden="true"><use href="#i-say"/></svg></button></td></tr>
+        <tr class="row"><td lang="en">do</td><td class="tr2" lang="en">did · <b>done</b></td><td class="mn">делать</td><td><button class="say" type="button" data-say="do, did, done" aria-label="Озвучить do"><svg aria-hidden="true"><use href="#i-say"/></svg></button></td></tr>
+        <tr class="row"><td lang="en">make</td><td class="tr2" lang="en">made · <b>made</b></td><td class="mn">делать, создавать</td><td><button class="say" type="button" data-say="make, made, made" aria-label="Озвучить make"><svg aria-hidden="true"><use href="#i-say"/></svg></button></td></tr>
+        <tr class="row"><td lang="en">see</td><td class="tr2" lang="en">saw · <b>seen</b></td><td class="mn">видеть</td><td><button class="say" type="button" data-say="see, saw, seen" aria-label="Озвучить see"><svg aria-hidden="true"><use href="#i-say"/></svg></button></td></tr>
+        <tr class="row"><td lang="en">know</td><td class="tr2" lang="en">knew · <b>known</b></td><td class="mn">знать</td><td><button class="say" type="button" data-say="know, knew, known" aria-label="Озвучить know"><svg aria-hidden="true"><use href="#i-say"/></svg></button></td></tr>
+        <tr class="row"><td lang="en">take</td><td class="tr2" lang="en">took · <b>taken</b></td><td class="mn">брать</td><td><button class="say" type="button" data-say="take, took, taken" aria-label="Озвучить take"><svg aria-hidden="true"><use href="#i-say"/></svg></button></td></tr>
+        <tr class="row more"><td lang="en">get</td><td class="tr2" lang="en">got · <b>got</b>, в США <b>gotten</b></td><td class="mn">получать, становиться</td><td><button class="say" type="button" data-say="get, got, got" aria-label="Озвучить get"><svg aria-hidden="true"><use href="#i-say"/></svg></button></td></tr>
+        <tr class="row more"><td lang="en">give</td><td class="tr2" lang="en">gave · <b>given</b></td><td class="mn">давать</td><td><button class="say" type="button" data-say="give, gave, given" aria-label="Озвучить give"><svg aria-hidden="true"><use href="#i-say"/></svg></button></td></tr>
+        <tr class="row more"><td lang="en">come</td><td class="tr2" lang="en">came · <b>come</b></td><td class="mn">приходить</td><td><button class="say" type="button" data-say="come, came, come" aria-label="Озвучить come"><svg aria-hidden="true"><use href="#i-say"/></svg></button></td></tr>
+        <tr class="row more"><td lang="en">write</td><td class="tr2" lang="en">wrote · <b>written</b></td><td class="mn">писать</td><td><button class="say" type="button" data-say="write, wrote, written" aria-label="Озвучить write"><svg aria-hidden="true"><use href="#i-say"/></svg></button></td></tr>
+        <tr class="row more"><td lang="en">find</td><td class="tr2" lang="en">found · <b>found</b></td><td class="mn">находить</td><td><button class="say" type="button" data-say="find, found, found" aria-label="Озвучить find"><svg aria-hidden="true"><use href="#i-say"/></svg></button></td></tr>
+        <tr class="row more"><td lang="en">meet</td><td class="tr2" lang="en">met · <b>met</b></td><td class="mn">встречать, знакомиться</td><td><button class="say" type="button" data-say="meet, met, met" aria-label="Озвучить meet"><svg aria-hidden="true"><use href="#i-say"/></svg></button></td></tr>
+        <tr class="row more"><td lang="en">buy</td><td class="tr2" lang="en">bought · <b>bought</b></td><td class="mn">покупать</td><td><button class="say" type="button" data-say="buy, bought, bought" aria-label="Озвучить buy"><svg aria-hidden="true"><use href="#i-say"/></svg></button></td></tr>
+        <tr class="row more"><td lang="en">forget</td><td class="tr2" lang="en">forgot · <b>forgotten</b></td><td class="mn">забывать</td><td><button class="say" type="button" data-say="forget, forgot, forgotten" aria-label="Озвучить forget"><svg aria-hidden="true"><use href="#i-say"/></svg></button></td></tr>
+      </tbody>
+    </table>
+    <div class="btns mt"><button class="btn blue" type="button" id="vocMore" aria-expanded="false">Показать все глаголы</button></div>
+  </div>
+</div></section>
+
+<div class="ribbon b" aria-hidden="true"><div class="tr8"><span lang="en">been<svg aria-hidden="true"><use href="#daisy"/></svg></span><span lang="en">gone<svg aria-hidden="true"><use href="#daisy"/></svg></span><span lang="en">done<svg aria-hidden="true"><use href="#daisy"/></svg></span><span lang="en">seen<svg aria-hidden="true"><use href="#daisy"/></svg></span><span lang="en">known<svg aria-hidden="true"><use href="#daisy"/></svg></span><span lang="en">taken<svg aria-hidden="true"><use href="#daisy"/></svg></span><span lang="en">written<svg aria-hidden="true"><use href="#daisy"/></svg></span><span lang="en">forgotten<svg aria-hidden="true"><use href="#daisy"/></svg></span><span lang="en">been<svg aria-hidden="true"><use href="#daisy"/></svg></span><span lang="en">gone<svg aria-hidden="true"><use href="#daisy"/></svg></span><span lang="en">done<svg aria-hidden="true"><use href="#daisy"/></svg></span><span lang="en">seen<svg aria-hidden="true"><use href="#daisy"/></svg></span><span lang="en">known<svg aria-hidden="true"><use href="#daisy"/></svg></span><span lang="en">taken<svg aria-hidden="true"><use href="#daisy"/></svg></span><span lang="en">written<svg aria-hidden="true"><use href="#daisy"/></svg></span><span lang="en">forgotten<svg aria-hidden="true"><use href="#daisy"/></svg></span></div></div>
+<!-- 4 -->
+<section id="oshibki" class="on-pink scal scal-t" style="margin:40px 0"><div class="wrap">
+  <div class="hh"><h2>Где спотыкаются <span class="sc">русскоязычные</span></h2><span class="stk bob" aria-hidden="true"><svg><use href="#il-oops"/></svg></span></div>
+  <p class="lead narrow" style="color:#fff">Пять ошибок. В голове они звучат нормально. В разговоре выдают, что думаешь по-русски.</p>
+  <div class="mis mt" id="mis">
+    <div class="mi rv"><h3><span class="ic"><svg aria-hidden="true"><use href="#i-home"/></svg></span>Живу с 2020</h3><div class="bad" lang="en"><svg aria-hidden="true"><use href="#i-no"/></svg>I live here since 2020.</div><div class="good" lang="en"><svg aria-hidden="true"><use href="#i-ok"/></svg>I've lived here since 2020.<button class="say" type="button" data-say="I've lived here since 2020." aria-label="Озвучить"><svg aria-hidden="true"><use href="#i-say"/></svg></button></div><p>Русское "живу" стоит в настоящем. Английскому нужен <span lang="en">have</span>: началось тогда и тянется до сейчас.</p></div>
+    <div class="mi rv"><h3><span class="ic"><svg aria-hidden="true"><use href="#i-cal"/></svg></span>Вчера и have</h3><div class="bad" lang="en"><svg aria-hidden="true"><use href="#i-no"/></svg>I have seen him yesterday.</div><div class="good" lang="en"><svg aria-hidden="true"><use href="#i-ok"/></svg>I saw him yesterday.<button class="say" type="button" data-say="I saw him yesterday." aria-label="Озвучить"><svg aria-hidden="true"><use href="#i-say"/></svg></button></div><p><span lang="en">yesterday</span> это точное время в прошлом. С ним только Past Simple. <span lang="en">have</span> и <span lang="en">yesterday</span> в одной фразе не уживаются.</p></div>
+    <div class="mi rv"><h3><span class="ic"><svg aria-hidden="true"><use href="#i-hourglass"/></svg></span>since два года</h3><div class="bad" lang="en"><svg aria-hidden="true"><use href="#i-no"/></svg>I've lived here since two years.</div><div class="good" lang="en"><svg aria-hidden="true"><use href="#i-ok"/></svg>I've lived here for two years.<button class="say" type="button" data-say="I've lived here for two years." aria-label="Озвучить"><svg aria-hidden="true"><use href="#i-say"/></svg></button></div><p>Срок идёт с <span lang="en">for</span>. <span lang="en">since</span> только с точкой: <span lang="en">since 2024, since Monday</span>.</p></div>
+    <div class="mi rv"><h3><span class="ic"><svg aria-hidden="true"><use href="#i-swap"/></svg></span>Не та форма</h3><div class="bad" lang="en"><svg aria-hidden="true"><use href="#i-no"/></svg>I have went.</div><div class="good" lang="en"><svg aria-hidden="true"><use href="#i-ok"/></svg>I have gone.<button class="say" type="button" data-say="I have gone." aria-label="Озвучить"><svg aria-hidden="true"><use href="#i-say"/></svg></button></div><p>После <span lang="en">have</span> нужна третья форма. <span lang="en">went</span> это вторая. Учи тройками: <span lang="en">go, went, gone</span>.</p></div>
+    <div class="mi rv"><h3><span class="ic"><svg aria-hidden="true"><use href="#i-user"/></svg></span>has для "она"</h3><div class="bad" lang="en"><svg aria-hidden="true"><use href="#i-no"/></svg>She have finished.</div><div class="good" lang="en"><svg aria-hidden="true"><use href="#i-ok"/></svg>She has finished.<button class="say" type="button" data-say="She has finished." aria-label="Озвучить"><svg aria-hidden="true"><use href="#i-say"/></svg></button></div><p><span lang="en">he, she, it</span> забирают <span lang="en">has</span>. В быстрой речи эта буква теряется первой.</p></div>
+  </div>
+</div></section>
+
+<!-- 5 -->
+<section id="iskl"><svg class="fd " data-s="-50" style="left:-12px;top:30px;width:120px;height:70px" aria-hidden="true"><use href="#cloud"/></svg><svg class="fd " data-s="50" style="right:2%;top:50%;width:50px;height:50px" aria-hidden="true"><use href="#daisy"/></svg><div class="wrap">
+  <div class="hh"><h2>Исключения: <span class="sc">где правило гнётся</span></h2><span class="stk bob" aria-hidden="true"><svg><use href="#il-star"/></svg></span></div>
+  <div class="two">
+    <div>
+      <h3>В правилах</h3>
+      <details class="dd" open><summary><span class="sl"><svg aria-hidden="true"><use href="#i-hourglass"/></svg>Когда важен процесс</span><svg aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="dc"><p>У Present Perfect есть брат. Полное имя: <b lang="en">Present Perfect Continuous</b>. Запомни его. Оно ещё вернётся.</p><p><span lang="en">I've been waiting for an hour.</span> Час жду, и это всё ещё процесс.</p><p style="margin:0"><span lang="en">I've written three emails.</span> Написала три письма. Тут важен результат, поэтому обычный Present Perfect.</p></div></details>
+      <details class="dd"><summary><span class="sl"><svg aria-hidden="true"><use href="#i-heart"/></svg>Глаголы состояния</span><svg aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="dc"><p style="margin:0"><span lang="en">know, like, want, own</span> описывают состояние, а не действие. В Continuous их не ставят: <span lang="en">I've known him for years</span>. Сказать <span lang="en">I've been knowing</span> нельзя.</p></div></details>
+      <details class="dd"><summary><span class="sl"><svg aria-hidden="true"><use href="#i-star"/></svg>Первый раз</span><svg aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="dc"><p style="margin:0">После <span lang="en">It's the first time</span> всегда Present Perfect: <span lang="en">It's the first time I've seen snow.</span> По-русски "впервые вижу снег", в настоящем. Ловушка та же, что с "живу с 2020".</p></div></details>
+      <details class="dd"><summary><span class="sl"><svg aria-hidden="true"><use href="#i-link"/></svg>since и целое событие</span><svg aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="dc"><p style="margin:0">После <span lang="en">since</span> может стоять целая фраза. Она в Past Simple, потому что событие закончилось: <span lang="en">I've studied English since I was twelve.</span></p></div></details>
+      <details class="dd"><summary><span class="sl"><svg aria-hidden="true"><use href="#i-globe"/></svg>Американский вариант</span><svg aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="dc"><p style="margin:0">В США с <span lang="en">just, already, yet</span> часто говорят в Past Simple: <span lang="en">Did you eat yet?</span> Британец спросит <span lang="en">Have you eaten yet?</span> Обе фразы живые. В учебниках и на экзаменах чаще учат британский вариант.</p></div></details>
+    </div>
+    <div>
+      <h3>В словах</h3>
+      <div class="card p"><span class="ic2"><svg aria-hidden="true"><use href="#i-clock"/></svg></span><p><b lang="en">just</b> и <b lang="en">just now</b></p><p><span lang="en">just</span> это "только что" и Present Perfect. <span lang="en">just now</span> это "минуту назад", точный момент, и Past Simple.</p><div class="ex" data-say="I saw her just now." style="margin-bottom:0"><div class="tt"><span class="tr" lang="en">I saw her just now.</span><span class="ru">Я видела её минуту назад.</span></div></div></div>
+      <div class="card mt"><span class="ic2"><svg aria-hidden="true"><use href="#i-swap"/></svg></span><p><b lang="en">have got</b></p><p>Британцы часто говорят <span lang="en">have got</span> вместо <span lang="en">have</span>. По форме это Present Perfect, по смыслу просто "у меня есть".</p><div class="ex" data-say="I've got a new phone." style="margin-bottom:0"><div class="tt"><span class="tr" lang="en">I<span class="w"><i class="a">'ve</i></span> <span class="w"><i class="a2">got</i></span> a new phone.</span><span class="ru">У меня новый телефон.</span></div></div></div>
+      <div class="card g mt"><span class="ic2"><svg aria-hidden="true"><use href="#i-cal"/></svg></span><p><b lang="en">lately, recently, so far</b></p><p style="margin:0">Слова про недавний отрезок, который тянется до сейчас. С ними тоже Present Perfect: <span lang="en">I haven't slept much lately.</span> <span lang="en">So far, so good.</span></p></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- 6 -->
+<section id="itog" class="on-green scal scal-t" style="margin:40px 0"><div class="wrap">
+  <div class="hh"><h2>Итог <span class="sc">на одном экране</span></h2><span class="stk bob" aria-hidden="true"><svg><use href="#il-doc"/></svg></span></div>
+  <div class="sum mt" id="sum">
+    <div class="sm rv"><span class="f" lang="en"><svg aria-hidden="true"><use href="#i-blocks"/></svg>have / has + V3</span><p><span lang="en">I have lived, she has lived</span>. Вся конструкция.</p></div>
+    <div class="sm rv"><span class="f"><svg aria-hidden="true"><use href="#i-user"/></svg><span lang="en">he, she, it</span> → <span lang="en">has</span></span><p>Остальные берут <span lang="en">have</span>.</p></div>
+    <div class="sm rv"><span class="f"><svg aria-hidden="true"><use href="#i-hourglass"/></svg>for + срок, since + точка</span><p><span lang="en">for two years, since 2024</span>.</p></div>
+    <div class="sm rv"><span class="f" lang="en"><svg aria-hidden="true"><use href="#i-flag"/></svg>ever, never, already, yet, just</span><p>Слова-маячки. Увидела, вспоминай про <span lang="en">have</span>.</p></div>
+    <div class="sm rv"><span class="f"><svg aria-hidden="true"><use href="#i-cal"/></svg>Точное время → Past Simple</span><p><span lang="en">yesterday, last week, in 2019</span>: только вторая форма.</p></div>
+    <div class="sm rv"><span class="f" lang="en"><svg aria-hidden="true"><use href="#i-swap"/></svg>I've, she's, haven't</span><p>Сжимай в речи. В деловом письме пиши полностью.</p></div>
+  </div>
+  <p class="lead mt" style="color:#fff">Past Simple рассказывает, что было. Present Perfect показывает, что из этого осталось.</p>
+</div></section>
+
+<!-- 7 -->
+<section id="test"><div class="wrap narrow"><svg class="fd sway" data-s="40" style="right:1%;top:60px;width:46px;height:92px" aria-hidden="true" color="#EA6C86"><use href="#tulip"/></svg><svg class="fd " data-s="-50" style="left:2%;top:40%;width:44px;height:44px" aria-hidden="true"><use href="#daisy"/></svg><svg class="fd " data-s="-60" style="right:-14px;top:75%;width:110px;height:64px" aria-hidden="true"><use href="#cloud"/></svg><div class="wrap">
+  <div class="hh"><h2>Проверь себя: <span class="sc">10 заданий</span></h2><span class="stk bob" aria-hidden="true"><svg><use href="#il-pen"/></svg></span></div>
+  <p class="lead">Отвечай сразу. Разбор появится под каждым заданием.</p>
+  <div class="qz mt" id="qz"></div>
+  <div class="score"><span id="score" aria-live="polite">0 из 10</span></div>
+</div></section>
+<section class="mst scal scal-t"><div class="wrap">
+  <div class="fr cp-fl"><img src="media/dias-window-read.webp" alt="Диас с книгой у окна вечером" width="900" height="675" loading="lazy" style="object-position:76% 40%"></div>
+  <div>
+    <h2>How long have you been in Rome? <span class="sc">Теперь я знаю, как ответить</span></h2>
+    <ul class="ticks">
+      <li><svg aria-hidden="true"><use href="#i-ok"/></svg><span><b lang="en">I've lived here for...</b> звучит как "сейчас", а не как прошлое.</span></li>
+      <li><svg aria-hidden="true"><use href="#i-ok"/></svg><span><b lang="en">for</b> и <b lang="en">since</b> больше не путаются: срок или точка.</span></li>
+      <li><svg aria-hidden="true"><use href="#i-ok"/></svg><span><b lang="en">yesterday</b> и <b lang="en">have</b> больше не встречаются в одной фразе.</span></li>
+    </ul>
+    <p class="lead">Это была одна тема. На платформе 210+ гайдов по грамматике, 170+ по лексике и 700+ материалов. 30 € один раз.</p>
+    <a class="btn pink" href="#platform">Смотреть, что внутри<svg aria-hidden="true"><use href="#i-down"/></svg></a>
+  </div>
+</div></section>
+
+<section id="platform"><div class="wrap">
+  <div class="unmask">
+    <span class="stk bob" aria-hidden="true" style="margin:0 auto 14px"><svg><use href="#il-star"/></svg></span>
+    <h2>Вы меня раскусили. <span class="sc">Это реклама.</span></h2>
+    <p class="lead">Не Present Perfect. Он бесплатный, его придумали задолго до меня.</p>
+    <p>Реклама моего курса. Но сначала две истории. Короткие. Возможно, про тебя.</p>
+    <div class="fr cp-sq"><img src="media/dias-coffee.webp" alt="Диас с чашкой капучино в римском кафе" width="675" height="900" loading="lazy" style="object-position:50% 40%"></div>
+  </div>
+
+  <div class="grid g2 mt2">
+    <div class="scene rv">
+      <div class="sp" aria-hidden="true"><svg><use href="#il-chat"/></svg></div>
+      <h3>How long have you been learning English? <span class="sc">Вопрос, после которого неловко</span></h3>
+      <p>Знакомство. Конференция, хостел или созвон с новой командой.</p>
+      <p>Тебя спрашивают: <b lang="en">How long have you been learning English?</b></p>
+      <p>Честно считаешь. Школа. Курсы. Приложения. Сериалы с субтитрами.</p>
+      <p>Отвечаешь: <b lang="en">I learn English for ten years.</b></p>
+      <p>Собеседник кивает. Он услышал две вещи. Десять лет. И ошибку прямо в этой фразе.</p>
+      <p class="punch">Годы учёбы никто не видит. Видят одну фразу.</p>
+    </div>
+    <div class="scene b rv">
+      <div class="sp" aria-hidden="true"><svg><use href="#il-doc"/></svg></div>
+      <h3>Опыт есть. <span class="sc">Время не то.</span></h3>
+      <p>Вакансия мечты. Сопроводительное письмо на английском.</p>
+      <p>Опыт хороший: несколько лет в одной компании. Пишешь: <b lang="en">I work here since 2019.</b></p>
+      <p>Перечитываешь. Вроде понятно. Отправляешь.</p>
+      <p>Через неделю шаблонный отказ. Причину не пишут.</p>
+      <p>Ты гадаешь до следующей вакансии. Рекрутер забыл тебя через минуту.</p>
+      <p class="punch">Опыт был настоящий. Время было не то.</p>
+    </div>
+  </div>
+
+  <div class="delay rv" id="delay">
+    <h3>Сколько ты уже <span class="sc">собираешься выучить английский?</span></h3>
+    <p>Подвинь честно. Никто не видит.</p>
+    <label class="vh" for="dlR">Сколько лет ты собираешься выучить английский</label>
+    <input type="range" id="dlR" min="1" max="15" step="1" value="3">
+    <div class="dl-sc" aria-hidden="true"><span>1 год</span><span>15 лет</span></div>
+    <div class="dl-out" aria-live="polite">
+      <div class="dl-en"><span lang="en">I've been planning to learn English for <b id="dlY">3 years</b>.</span><button class="say" type="button" id="dlSay" data-say="I've been planning to learn English for 3 years." aria-label="Озвучить фразу"><svg aria-hidden="true"><use href="#i-say"/></svg></button></div>
+      <p class="dl-ru" id="dlRu">Собираюсь выучить английский уже 3 года. Да, это Present Perfect Continuous. Я же говорил, что оно вернётся.</p>
+      <div class="dl-num"><div><b id="dlD">1095</b><span id="dlDt">дней ты уже ждёшь</span></div><div><b>16</b><span>недель по карте от нуля до A1</span></div></div>
+      <p class="mt" id="dlC">30 € на эти дни: 2,7 цента в день. Ждать дольше дороже.</p>
+    </div>
+    <a class="btn pink" href="https://app.lava.top/products/2c950aa0-d8be-4317-8f39-0f9b4016f5da" target="_blank" rel="noopener">Хватит собираться · 30 €</a>
+  </div>
+
+  <p class="bridge">Вот так разобрана одна тема. <span>А в Dias English так разобраны все.</span></p>
+  <p class="lead" style="text-align:center;max-width:760px;margin-inline:auto">Я собрал Dias English: курс-платформу в Notion от A0 до C1. Дорожная карта по уровням, гайды по темам, словарь Lexika, практика с ИИ в Gemini и трекер привычек.</p>
+
+  <div class="author rv">
+    <div class="fr cp-ar"><img src="media/dias-colosseum.webp" alt="Диас у Колизея в Риме" width="675" height="900" loading="lazy" style="object-position:50% 30%"></div>
+    <div>
+      <h3>Кто это <span class="sc">собрал</span></h3>
+      <p>Я Диас. Вырос в Казыгурте, окончил НИШ, теперь учусь в Риме, в Sapienza. Программа полностью на английском.</p>
+      <p>Английский у меня каждый день: лекции, экзамены, письма, разговоры с одногруппниками. Ошибки из этой страницы я делал сам. Некоторые на полях эссе, красной ручкой.</p>
+      <p>Курс устроен так же, как эта страница: по шагам, с примерами из жизни и проверкой в конце.</p>
+      <div class="facts"><span><svg aria-hidden="true"><use href="#i-pin"/></svg>Казыгурт</span><span><svg aria-hidden="true"><use href="#i-book"/></svg>НИШ</span><span><svg aria-hidden="true"><use href="#i-globe"/></svg>Sapienza, Рим</span></div>
+    </div>
+  </div>
+
+  <h3 class="mt2">Как курс выглядит <span class="sc">внутри</span></h3>
+  <p>Настоящие скриншоты. Ничего не дорисовано.</p>
+  <div class="gal">
+    <figure class="gbig rv"><img src="media/pf-roadmap.webp" alt="Дорожная карта A0-A1 в курсе Dias English" width="1100" height="688" loading="lazy"><figcaption><b>Дорожная карта A0-A1</b><small>Для кого, итог и нагрузка. Этапы по неделям и чек-лист на каждый этап.</small></figcaption></figure>
+    <figure class="rv"><img src="media/pf-grammar.webp" alt="Список тем грамматики уровня A1" width="1100" height="688" loading="lazy"><figcaption><b>Грамматика A1</b><small>Каждая тема на своей странице, с упражнениями. Времена идут по уровням.</small></figcaption></figure>
+    <figure class="rv"><img src="media/pf-lexika.webp" alt="Словарь Lexika: темы с картинками" width="1100" height="688" loading="lazy"><figcaption><b>Lexika</b><small>Слова по темам с картинками. Озвучка и проверка от ИИ.</small></figcaption></figure>
+    <figure class="rv"><img src="media/pf-gemini.webp" alt="Ситуации для разговора с ИИ в Gemini" width="1100" height="688" loading="lazy"><figcaption><b>Gemini</b><small>Ситуации для разговора с ИИ: магазин, касса, возврат товара.</small></figcaption></figure>
+    <figure class="rv"><img src="media/pf-b2.webp" alt="Главная страница уровня B2-C1" width="1100" height="688" loading="lazy"><figcaption><b>Главная B2-C1</b><small>Навигация по уровню и подборка: мультфильмы, YouTube, подкасты.</small></figcaption></figure>
+    <figure class="rv"><img src="media/pf-a2.webp" alt="Главная страница уровня A2-B1 с трекером" width="1100" height="688" loading="lazy"><figcaption><b>Главная A2-B1</b><small>Свой уровень, своя карта, ресурсы и таймер.</small></figcaption></figure>
+  </div>
+
+  <div class="mt2" style="text-align:center">
+    <h3>Запись экрана <span class="sc">без монтажа</span></h3>
+    <p>Листаю дорожную карту. Так она выглядит, когда ты внутри.</p>
+    <div class="brw"><div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Dias English · дорожная карта</span></div><video class="lz" muted loop playsinline preload="none" poster="media/pf-roadmap.jpg" data-src="media/pf-roadmap.mp4" width="1100" height="688" aria-label="Запись экрана: дорожная карта курса"></video></div>
+  </div>
+
+  <div class="mt2" style="text-align:center">
+    <h3>С телефона <span class="sc">тоже</span></h3>
+    <p>Курс открывается в Notion. Приложение бесплатное, работает на телефоне и ноутбуке.</p>
+    <div class="phones">
+      <div class="ph rv"><img src="media/pf-m-roadmap.webp" alt="Дорожная карта на экране телефона" width="540" height="1168" loading="lazy"><small>Дорожная карта</small></div>
+      <div class="ph rv"><img src="media/pf-m-gemini.webp" alt="Ситуации Gemini на экране телефона" width="600" height="1200" loading="lazy"><small>Gemini</small></div>
+      <div class="ph rv"><img src="media/pf-m-lexika.webp" alt="Словарь Lexika на экране телефона" width="520" height="1125" loading="lazy"><small>Lexika</small></div>
+      <div class="ph rv"><img src="media/pf-m-tracker.webp" alt="Трекер привычек на экране телефона" width="600" height="1299" loading="lazy"><small>Трекер</small></div>
+    </div>
+  </div>
+
+  <div class="ribbon" aria-hidden="true" style="margin:56px -16px 0"><div class="tr8"><span>210+ гайдов по грамматике<svg aria-hidden="true"><use href="#daisy"/></svg></span><span>170+ по лексике<svg aria-hidden="true"><use href="#daisy"/></svg></span><span>700+ материалов<svg aria-hidden="true"><use href="#daisy"/></svg></span><span>3 дорожные карты<svg aria-hidden="true"><use href="#daisy"/></svg></span><span>A0-C1<svg aria-hidden="true"><use href="#daisy"/></svg></span><span>30 € навсегда<svg aria-hidden="true"><use href="#daisy"/></svg></span><span>210+ гайдов по грамматике<svg aria-hidden="true"><use href="#daisy"/></svg></span><span>170+ по лексике<svg aria-hidden="true"><use href="#daisy"/></svg></span><span>700+ материалов<svg aria-hidden="true"><use href="#daisy"/></svg></span><span>3 дорожные карты<svg aria-hidden="true"><use href="#daisy"/></svg></span><span>A0-C1<svg aria-hidden="true"><use href="#daisy"/></svg></span><span>30 € навсегда<svg aria-hidden="true"><use href="#daisy"/></svg></span></div></div>
+  <h3 class="mt">Что внутри, <span class="sc">в цифрах</span></h3>
+  <div class="stats" id="stats">
+    <div class="stt rv"><b><span class="cnt" data-to="210">210</span>+</b><span>гайдов по грамматике, по уровням от A0 до C1</span></div>
+    <div class="stt rv"><b><span class="cnt" data-to="170">170</span>+</b><span>гайдов по лексике с озвучкой и проверкой от ИИ</span></div>
+    <div class="stt rv"><b><span class="cnt" data-to="700">700</span>+</b><span>материалов в архиве: книги, фильмы, аудио, экзамены</span></div>
+    <div class="stt rv"><b><span class="cnt" data-to="3">3</span></b><span>дорожные карты: A0-A1, A2-B1, B2-C1</span></div>
+    <div class="stt rv"><b><span class="cnt" data-to="16">16</span></b><span>недель по карте от нуля до A1, с тестом в конце</span></div>
+    <div class="stt rv"><b><span class="cnt" data-to="4">4</span></b><span>навыка в трекере: Reading, Listening, Speaking, Writing</span></div>
+  </div>
+
+  <div class="day rv">
+    <h3 style="text-align:center">Один день <span class="sc">по карте</span></h3>
+    <div class="dbar" id="dbar" role="img" aria-label="Один день: 10 минут слова, 25 минут тема, 10 минут аудио"><div>10 мин<small>слова</small></div><div>25 мин<small>тема</small></div><div>10 мин<small>аудио</small></div></div>
+    <p style="margin:0;text-align:center">45-60 минут в день, 5 дней в неделю. Плюс день практики и день отдыха. Есть только 30 минут? Карта работает и так, сроки растягиваются в 1,5-2 раза.</p>
+  </div>
+
+  <div class="lv">
+    <h3 style="text-align:center">Три уровня, <span class="sc">одна покупка</span></h3>
+    <div class="bars" id="bars" role="img" aria-label="Уровни A0, A1, A2, B1, B2, C1 в трёх дорожных картах">
+      <div><i></i><span>A0</span></div><div><i></i><span>A1</span></div><div><i></i><span>A2</span></div><div><i></i><span>B1</span></div><div><i></i><span>B2</span></div><div><i></i><span>C1</span></div>
+    </div>
+    <div class="lvg" aria-hidden="true"><span>A0-A1</span><span>A2-B1</span><span>B2-C1</span></div>
+    <div class="tags"><span>Не знаешь уровень? Первый шаг это тест</span><span>Тест в конце этапа</span><span>Больше 60%: идёшь дальше</span></div>
+  </div>
+
+  <h3 class="mt2">Как это <span class="sc">работает</span></h3>
+  <div class="how">
+    <div class="hw rv"><span class="nn">1</span><span class="hi"><svg aria-hidden="true"><use href="#i-flag"/></svg></span><h4>Выбираешь уровень</h4><p>Из трёх: A0-A1, A2-B1 или B2-C1.</p></div>
+    <div class="hw rv"><span class="nn">2</span><span class="hi"><svg aria-hidden="true"><use href="#i-map"/></svg></span><h4>Открываешь карту</h4><p>План на каждую неделю и сколько минут в день.</p></div>
+    <div class="hw rv"><span class="nn">3</span><span class="hi"><svg aria-hidden="true"><use href="#i-clock"/></svg></span><h4>Проходишь день</h4><p>10 минут слова, 25 минут тема, 10 минут слушаешь.</p></div>
+    <div class="hw rv"><span class="nn">4</span><span class="hi"><svg aria-hidden="true"><use href="#i-bot"/></svg></span><h4>Говоришь с Gemini</h4><p>Сценки, где отвечаешь сам и вслух: магазин, касса, аптека, врач.</p></div>
+    <div class="hw rv"><span class="nn">5</span><span class="hi"><svg aria-hidden="true"><use href="#i-chart"/></svg></span><h4>Отмечаешь в трекере</h4><p>Минуты по дням и четыре навыка: Reading, Listening, Speaking, Writing.</p></div>
+    <div class="hw rv"><span class="nn">6</span><span class="hi"><svg aria-hidden="true"><use href="#i-pencil"/></svg></span><h4>Пишешь</h4><p>В разделе Writing: как писать на английском регулярно.</p></div>
+  </div>
+
+  <h3 class="mt2">Нажми на то, <span class="sc">что про тебя</span></h3>
+  <p>Скажу, с чего начать именно тебе.</p>
+  <div class="pick" id="pick">
+    <button type="button" data-k="silent"><span class="pi"><svg aria-hidden="true"><use href="#i-chat"/></svg></span>Учу годами и всё ещё молчу</button>
+    <button type="button" data-k="work"><span class="pi"><svg aria-hidden="true"><use href="#i-brief"/></svg></span>Нужен английский для работы</button>
+    <button type="button" data-k="exam"><span class="pi"><svg aria-hidden="true"><use href="#i-star"/></svg></span>Готовлюсь к экзамену</button>
+    <button type="button" data-k="zero"><span class="pi"><svg aria-hidden="true"><use href="#i-home"/></svg></span>Начинаю с нуля</button>
+    <button type="button" data-k="ear"><span class="pi"><svg aria-hidden="true"><use href="#i-ear"/></svg></span>Читаю, но не понимаю на слух</button>
+    <button type="button" data-k="lvl"><span class="pi"><svg aria-hidden="true"><use href="#i-cal"/></svg></span>Не знаю свой уровень</button>
+  </div>
+  <div class="pick-r" id="pickR" aria-live="polite"></div>
+
+  <div class="vs">
+    <div class="no rv"><h3>Сейчас</h3><ul>
+      <li><svg aria-hidden="true"><use href="#i-no"/></svg>Тема понятна, пока читаешь. Через неделю пусто</li>
+      <li><svg aria-hidden="true"><use href="#i-no"/></svg>Ошибку слышишь, но не понимаешь, в чём она</li>
+      <li><svg aria-hidden="true"><use href="#i-no"/></svg>Говоришь по-английски только в голове</li>
+      <li><svg aria-hidden="true"><use href="#i-no"/></svg>Занимаешься рывками, когда есть настроение</li>
+    </ul></div>
+    <div class="yes rv"><h3>С Dias English</h3><ul>
+      <li><svg aria-hidden="true"><use href="#i-ok"/></svg>Карта на каждую неделю и сколько минут в день</li>
+      <li><svg aria-hidden="true"><use href="#i-ok"/></svg>Темы разобраны по шагам, как на этой странице</li>
+      <li><svg aria-hidden="true"><use href="#i-ok"/></svg>Говоришь вслух с Gemini в живых ситуациях</li>
+      <li><svg aria-hidden="true"><use href="#i-ok"/></svg>Трекер показывает, что ты сделала за неделю</li>
+    </ul></div>
+  </div>
+
+  <div class="tonight rv">
+    <h3>Что будет <span class="sc">сегодня вечером</span></h3>
+    <div class="tn">
+      <div><span class="ti"><svg aria-hidden="true"><use href="#i-wallet"/></svg></span><p><b>Оплата на lava.top</b><small>30 € один раз. Без подписки.</small></p></div>
+      <div><span class="ti"><svg aria-hidden="true"><use href="#i-flag"/></svg></span><p><b>Тест на уровень</b><small>Первый шаг на карте. Он скажет, с какой карты начать.</small></p></div>
+      <div><span class="ti"><svg aria-hidden="true"><use href="#i-clock"/></svg></span><p><b>Первый день по карте</b><small>10 минут слова, 25 минут тема, 10 минут аудио.</small></p></div>
+    </div>
+    <p class="fin">Завтра утром ты уже не собираешься. Ты уже начала. <span lang="en">I've started.</span></p>
+  </div>
+
+  <div class="price" id="price">
+    <div>
+      <h3>Всё сразу <span class="sc">и навсегда</span></h3>
+      <ul>
+        <li><svg aria-hidden="true"><use href="#i-map"/></svg>3 уровня и 3 дорожные карты: A0-A1, A2-B1, B2-C1</li>
+        <li><svg aria-hidden="true"><use href="#i-book"/></svg>210+ гайдов по грамматике, по уровням</li>
+        <li><svg aria-hidden="true"><use href="#i-cards"/></svg>170+ гайдов по лексике: Lexika с озвучкой и проверкой от ИИ</li>
+        <li><svg aria-hidden="true"><use href="#i-play"/></svg>700+ материалов в архиве: книги, фильмы, аудио, экзамены</li>
+        <li><svg aria-hidden="true"><use href="#i-bot"/></svg>Gemini: ситуации для разговора с ИИ</li>
+        <li><svg aria-hidden="true"><use href="#i-chart"/></svg>Трекер и привычки: минуты по дням и четыре навыка</li>
+        <li><svg aria-hidden="true"><use href="#i-pencil"/></svg>Раздел Writing: как писать регулярно</li>
+      </ul>
+    </div>
+    <div class="pbox">
+      <div class="amt">30 €</div>
+      <p class="per">Один раз. Доступ навсегда.</p>
+      <p class="per2">10 € за уровень. Три уровня в одной покупке.</p>
+      <p class="per2">Меньше 15 центов за гайд по грамматике. Лексика, Gemini и архив уже внутри.</p>
+      <p class="per2">Меньше 40 центов за день по карте от нуля до A1: 16 недель по 5 дней.</p>
+      <div class="tmr" aria-hidden="true"><b id="tM">15</b><i>:</i><b id="tS">00</b></div>
+      <p class="tmr-t" id="tT">Честный таймер. После нуля цена останется 30 €, скидок я не придумываю. Ноль значит другое: <span lang="en">have + V3</span> начнёт забываться.</p>
+      <a class="btn yel wide" href="https://app.lava.top/products/2c950aa0-d8be-4317-8f39-0f9b4016f5da" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-gift"/></svg>Забрать доступ за 30 €</a>
+    </div>
+  </div>
+  <div class="paynote"><span><svg aria-hidden="true"><use href="#i-lock"/></svg>Оплата на lava.top</span><span><svg aria-hidden="true"><use href="#i-ok"/></svg>Без подписки</span><span><svg aria-hidden="true"><use href="#i-phone"/></svg>Телефон и ноутбук</span></div>
+  <a class="wa" href="https://wa.me/message/IX7YNJVXVIL4I1" target="_blank" rel="noopener"><span class="pi"><svg aria-hidden="true"><use href="#i-phone"/></svg></span><span><b>Сомневаешься? Спроси меня в WhatsApp</b><small>Отвечу сам: что внутри и с какой карты начать</small></span></a>
+
+  <div class="faq narrow" style="margin-inline:auto">
+    <h3>Частые <span class="sc">вопросы</span></h3>
+    <details class="dd"><summary>Это подписка?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="dc"><p style="margin:0">Нет. 30 € один раз. Доступ навсегда.</p></div></details>
+    <details class="dd"><summary>Для какого уровня?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="dc"><p style="margin:0">От A0 до C1. Три уровня, у каждого своя карта: A0-A1, A2-B1, B2-C1.</p></div></details>
+    <details class="dd"><summary>Сколько времени в день?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="dc"><p style="margin:0">45-60 минут, 5 дней в неделю. Плюс день практики и день отдыха.</p></div></details>
+    <details class="dd"><summary>Если есть только 30 минут?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="dc"><p style="margin:0">Карта работает и так, сроки растягиваются в 1,5-2 раза.</p></div></details>
+    <details class="dd"><summary>Нужен ли Notion?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="dc"><p style="margin:0">Да, курс открывается в Notion. Приложение бесплатное, работает на телефоне и ноутбуке.</p></div></details>
+    <details class="dd"><summary>Есть живой преподаватель?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="dc"><p style="margin:0">Нет, врать не буду. Это курс-платформа: карта, гайды, лексика, практика с ИИ. Вопрос по теме или по курсу можно написать мне в WhatsApp, отвечаю сам.</p></div></details>
+    <details class="dd"><summary>Карта не проходит<svg aria-hidden="true"><use href="#i-plus"/></svg></summary><div class="dc"><p style="margin:0">Напиши в WhatsApp, подскажем, как оплатить.</p></div></details>
+  </div>
+  <p class="ps">P.S. Одногруппнице из Милана я так и не признался, что тогда ошибся. <span class="sc">I've never told her. Видишь, уже Present Perfect.</span></p>
+  <div class="btns" style="justify-content:center"><a class="btn yel" href="https://app.lava.top/products/2c950aa0-d8be-4317-8f39-0f9b4016f5da" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-gift"/></svg>Забрать доступ · 30 €</a></div>
+</div></section>
+</main>
+<footer><div class="wrap narrow">
+  <p>Разбор сделал Диас, автор Dias English. Учусь в Риме на программе полностью на английском. Примеры даны в британском варианте, американские отличия отмечены отдельно.</p>
+  <p>Вопрос по теме или по курсу? <a href="https://wa.me/message/IX7YNJVXVIL4I1" target="_blank" rel="noopener">Напиши в WhatsApp</a>, отвечу сам.</p>
+</div></footer>
+<div class="toast" id="toast" role="status"></div>
+<div class="dock" id="dock"><p>Доступ навсегда, 30 €<b id="dT">15:00</b></p><a class="btn yel" href="https://app.lava.top/products/2c950aa0-d8be-4317-8f39-0f9b4016f5da" target="_blank" rel="noopener">Забрать</a></div>
+<script src="assets/gsap-bundle.min.js"></script>
+<script>
+(function(){
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var G=(window.gsap&&window.ScrollTrigger)?window.gsap:null;
+var ANIM=!!G&&!RM;
+if(ANIM){document.documentElement.classList.add('gs');G.registerPlugin(ScrollTrigger);ScrollTrigger.config({ignoreMobileResize:true})}
+var SAY='<svg aria-hidden="true"><use href="#i-say"/></svg>';
+
+/* toast */
+var tst=$('#toast'),tT;function toast(t){tst.textContent=t;tst.classList.add('show');clearTimeout(tT);tT=setTimeout(function(){tst.classList.remove('show')},3200)}
+
+/* tts */
+var S=window.speechSynthesis,VOICE=null,lastB=null,warned=false;
+function pickV(){if(!S)return;var v=S.getVoices();VOICE=v.filter(function(x){return /^en(-|_)GB/i.test(x.lang)})[0]||v.filter(function(x){return /^en(-|_|$)/i.test(x.lang)})[0]||null}
+if(S){pickV();if(S.addEventListener)S.addEventListener('voiceschanged',pickV);else S.onvoiceschanged=pickV}
+function speak(txt,btn){
+  if(!S){toast('Браузер не умеет озвучивать. Попробуй Chrome или Safari.');return}
+  pickV();
+  if(!VOICE&&S.getVoices().length&&!warned){warned=true;toast('Английского голоса нет. Его можно добавить в настройках телефона или компьютера.')}
+  S.cancel();if(lastB)lastB.classList.remove('on');
+  var u=new SpeechSynthesisUtterance(txt);u.lang=VOICE?VOICE.lang:'en-GB';if(VOICE)u.voice=VOICE;u.rate=.92;
+  if(btn){btn.classList.add('on');lastB=btn;u.onend=u.onerror=function(){btn.classList.remove('on')}}
+  S.speak(u);
+}
+window.__speak=speak;
+$$('.ex[data-say]').forEach(function(ex){var b=document.createElement('button');b.type='button';b.className='say';b.setAttribute('data-say',ex.getAttribute('data-say'));b.setAttribute('aria-label','Озвучить: '+ex.getAttribute('data-say'));b.innerHTML=SAY;ex.appendChild(b)});
+document.addEventListener('click',function(e){var b=e.target.closest('.say');if(!b)return;e.stopPropagation();var t=b.getAttribute('data-say');if(t)speak(t,b)},true);
+
+/* nav */
+var dl=$('#navDl'),opn=$('#navOpen');
+function closeNav(){dl.classList.remove('open');opn.focus()}
+opn.addEventListener('click',function(){dl.classList.add('open');var a=$('#navP a');if(a)a.focus()});
+$('#navClose').addEventListener('click',closeNav);
+dl.addEventListener('click',function(e){if(e.target===dl)closeNav();if(e.target.closest('#navP a'))dl.classList.remove('open')});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&dl.classList.contains('open'))closeNav()});
+var links=$$('#navP a'),secs=links.map(function(a){return $(a.getAttribute('href'))});
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){var i=secs.indexOf(en.target);links.forEach(function(l,j){l.classList.toggle('cur',j===i)})}})},{rootMargin:'-45% 0px -50% 0px'});secs.forEach(function(s){if(s)io.observe(s)})}
+
+/* progress */
+var pr=$('#prog');function prog(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;pr.style.transform='scaleX('+(m>0?h.scrollTop/m:0)+')'}
+addEventListener('scroll',prog,{passive:true});prog();
+
+/* counters */
+function count(el){var to=+el.getAttribute('data-to');if(!ANIM){el.textContent=to;return}var o={v:0};G.to(o,{v:to,duration:1.4,ease:'power2.out',onUpdate:function(){el.textContent=Math.round(o.v)}})}
+
+/* hero word */
+if(ANIM){
+  var hb=$$('#heroWord .blk');G.set(hb,{opacity:0,y:30,scale:.8});
+  G.timeline({delay:.3}).to(hb[0],{opacity:1,y:0,scale:1,duration:.5,ease:'back.out(2)'}).to([hb[1],hb[2]],{opacity:1,y:0,scale:1,duration:.5,stagger:.15,ease:'back.out(2)'}).to([hb[3],hb[4]],{opacity:1,y:0,scale:1,duration:.5,stagger:.2,ease:'back.out(2)'});
+  G.to('.fl1',{rotation:360,duration:24,repeat:-1,ease:'none'});G.to('.fl2',{rotation:-360,duration:30,repeat:-1,ease:'none'});G.to('.cl1',{x:-14,duration:4,yoyo:true,repeat:-1,ease:'sine.inOut'});
+  document.querySelectorAll('.fd').forEach(function(e){G.to(e,{y:+e.getAttribute('data-s')*2,rotation:e.getAttribute('data-s')/4,ease:'none',scrollTrigger:{trigger:e.parentNode,start:'top bottom',end:'bottom top',scrub:true}})});
+  $$('.stk svg').forEach(function(e){G.from(e,{scale:0,rotation:-40,duration:.7,ease:'back.out(2)',scrollTrigger:{trigger:e,start:'top 90%',once:true}})});
+  ScrollTrigger.batch('.rv',{start:'top 88%',once:true,onEnter:function(b){G.to(b,{opacity:1,y:0,duration:.7,stagger:.1,ease:'power3.out'})}});
+}
+/* path counters */
+$$('#paths .count').forEach(function(c){if(ANIM){c.textContent='0';ScrollTrigger.create({trigger:c,start:'top 85%',once:true,onEnter:function(){count(c)}})}});
+
+/* steps chain */
+var sts=$$('#steps .st'),ln=$('#steps .ln'),stamp=$('#stamp');
+if(ANIM){ScrollTrigger.create({trigger:'#steps',start:'top 70%',end:'bottom 55%',scrub:.4,onUpdate:function(s){var p=s.progress;ln.style.transform='scaleY('+p+')';var k=Math.min(sts.length,Math.ceil(p*sts.length+.001));sts.forEach(function(e,i){e.classList.toggle('lit',i<k)});if(p>.97)stamp.classList.add('on')}})}
+else{ln.style.transform='scaleY(1)';sts.forEach(function(e){e.classList.add('lit')});stamp.classList.add('on')}
+
+/* timeline 5 years */
+var bars=$$('#tl .tl-bar i'),ab=$('#tlAb');
+if(ANIM){G.set(bars,{scaleX:0});G.set(ab,{opacity:0,y:16});var tl=G.timeline({scrollTrigger:{trigger:'#tl',start:'top 75%',end:'bottom 60%',scrub:.5}});tl.to(bars,{scaleX:1,stagger:.3,duration:.6,ease:'none'}).to(ab,{opacity:1,y:0,duration:.5})}
+
+/* builder */
+var bR=$('#bR'),bA1=$('#bA1'),bA2=$('#bA2'),kk=$('#bA1 .k'),gg=$('#bA1 .gg'),cap=$('#bCap'),dots=$$('#bDots i'),bStep=-1;
+var CAPS=['<b lang="en">I</b>: кто. Пока просто я.','<b lang="en">+ have</b>: рабочая лошадка. Сам ничего не значит, но тащит прошлое в сейчас.','<b lang="en">+ lived</b>: третья форма от live. Готово: <b lang="en">I have lived</b>, живу до сих пор.','Подлежащее <b lang="en">she</b>: have меняется на <b lang="en">has</b>. Готово: <b lang="en">she has lived</b>.'];
+function setB(i){if(i===bStep)return;bStep=i;cap.innerHTML=CAPS[i];dots.forEach(function(d,j){d.classList.toggle('on',j===i)});
+  var show1=i>=1,show2=i>=2,soft=i>=3;bR.textContent=soft?'She':'I';
+  if(ANIM){G.to(bA1,{opacity:show1?1:0,x:show1?0:60,scale:show1?1:.7,duration:.45,ease:'back.out(1.8)',overwrite:true});G.to(bA2,{opacity:show2?1:0,x:show2?0:60,scale:show2?1:.7,duration:.45,ease:'back.out(1.8)',overwrite:true});G.to(kk,{opacity:soft?0:1,y:soft?-18:0,duration:.35,overwrite:true});G.to(gg,{opacity:soft?1:0,y:soft?0:18,duration:.35,overwrite:true});G.fromTo(bR,{scale:soft?.8:1},{scale:1,duration:.35,ease:'back.out(2)'});bA1.style.boxShadow=soft?'0 0 0 4px #EA6C86':''}
+  else{bA1.style.opacity=show1?1:0;bA2.style.opacity=show2?1:0;kk.style.opacity=soft?0:1;gg.style.opacity=soft?1:0}
+}
+setB(0);
+if(ANIM){ScrollTrigger.create({trigger:'#builder',start:'center center',end:function(){return '+='+Math.round(innerHeight*1.4)},pin:true,scrub:true,onUpdate:function(s){setB(Math.min(3,Math.floor(s.progress*4.0001)))}})}
+else{var nb=document.createElement('div');nb.className='btns';nb.style.justifyContent='center';nb.style.marginTop='14px';nb.innerHTML='<button class="btn blue" type="button">Дальше</button>';$('#builder').appendChild(nb);nb.firstChild.addEventListener('click',function(){setB((bStep+1)%4)})}
+
+/* V3 forms */
+var hmW=$('#hmWord'),hmS=$$('#hmSfx span'),hmR=$('#hmRule'),hmSay=$('#hmSay');
+var RULE=['Правильный глагол: просто добавь -ed.','Кончается на e: добавь только -d.','Согласная + y: y превращается в -ied.','Неправильный глагол: третью форму надо знать.'];
+function hm(btn){$$('#hmChips .chip').forEach(function(c){c.classList.toggle('on',c===btn)});
+  var w=btn.getAttribute('data-w'),v=btn.getAttribute('data-v'),s=+btn.getAttribute('data-s'),k=0;
+  while(k<w.length&&k<v.length&&w[k]===v[k])k++;if(s===1)k=w.length;
+  hmW.innerHTML='<span style="color:var(--ink2);font-weight:500;font-size:.6em">'+w+' → </span>'+v.slice(0,k)+'<span class="v">'+v.slice(k)+'</span>';
+  hmS.forEach(function(e,j){e.classList.toggle('on',j===s)});
+  hmR.textContent=RULE[s]+' '+w+' → '+v+', '+btn.getAttribute('data-t')+'. I have '+v+'.';
+  hmSay.setAttribute('data-say','I have '+v);
+  if(ANIM){G.fromTo(hmW,{scale:.9,opacity:.4},{scale:1,opacity:1,duration:.35,ease:'back.out(2)'})}
+}
+$$('#hmChips .chip').forEach(function(c){c.addEventListener('click',function(){hm(c)})});hm($('#hmChips .chip'));
+if(ANIM){var ch=$$('#hmChips .chip');ScrollTrigger.create({trigger:'#hmChips',start:'top 75%',once:true,onEnter:function(){ch.forEach(function(c,i){setTimeout(function(){hm(c)},i*900)});setTimeout(function(){hm(ch[0])},ch.length*900)}})}
+
+/* Present Perfect vs Past Simple */
+var dL=$('#drLine'),dH=$('#drHead'),dS=$('#drStop'),dTr=$('#drTr'),dRu=$('#drRu'),dSay=$('#drSay'),LEN=460;
+dL.style.strokeDasharray=LEN;dL.style.strokeDashoffset=LEN;
+[dL,dH,dS].forEach(function(e){e.style.transition=RM?'none':'stroke-dashoffset .9s cubic-bezier(.3,.7,.2,1),opacity .4s'});
+function dr(m){$$('.seg button').forEach(function(b){var on=b.getAttribute('data-m')===m;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
+  if(m==='pp'){dL.style.strokeDashoffset=0;dH.style.opacity=1;dS.style.opacity=0;dTr.textContent="I've lived in Rome for a year.";dRu.textContent='Живу в Риме год. Приехал тогда, живу и сейчас.'}
+  else{dL.style.strokeDashoffset=LEN-220;dH.style.opacity=0;dS.style.opacity=1;dTr.textContent='I lived in Rome for a year.';dRu.textContent='Прожил в Риме год. Всё, уехал. Где ты теперь?'}
+  dSay.setAttribute('data-say',dTr.textContent);
+}
+$$('.seg button').forEach(function(b){b.addEventListener('click',function(){dr(b.getAttribute('data-m'))})});
+dH.style.opacity=0;
+if(ANIM){ScrollTrigger.create({trigger:'#dr',start:'top 75%',once:true,onEnter:function(){dr('pp')}})}else dr('pp');
+
+/* contractions */
+function dt(){$$('#dt .dtc').forEach(function(c,i){var o=$('.o',c),n=$('.n2',c);if(!n)return;
+  if(!ANIM){o.style.opacity=0;n.style.opacity=1;n.classList.add('ch');n.style.background='var(--yel)';n.style.borderRadius='6px';return}
+  G.timeline({delay:.4+i*.5}).to(o,{y:-20,opacity:0,duration:.35}).fromTo(n,{y:20,opacity:0},{y:0,opacity:1,duration:.4,ease:'back.out(2)'},'<.1').set(n,{backgroundColor:'#F1CA65',borderRadius:6})})}
+if(ANIM){ScrollTrigger.create({trigger:'#dt',start:'top 75%',once:true,onEnter:dt})}else dt();
+$$('#dt .dtc').forEach(function(c){c.addEventListener('click',function(e){if(e.target.closest('.say'))return;var o=$('.o',c),n=$('.n2',c);if(!n||!ANIM)return;G.set(o,{y:0,opacity:1});G.set(n,{opacity:0,backgroundColor:'transparent'});G.timeline({delay:.2}).to(o,{y:-20,opacity:0,duration:.35}).fromTo(n,{y:20,opacity:0},{y:0,opacity:1,duration:.4,ease:'back.out(2)'},'<.1').set(n,{backgroundColor:'#F1CA65',borderRadius:6})})});
+
+/* question order */
+var sl=$('#sovLine'),sw=$$('#sovLine .wc'),sLab=$('#sovLab'),sCap=$('#sovCap'),sSt=-1;
+var SC=['Кто, когда-нибудь, глагол, где. Вопрос слышно только по интонации.','Вперёд выходит <b lang="en">have</b>. Без него англичанин не поймёт, что это вопрос.','<b lang="en">Have you ever been to London?</b> have, кто, ever, третья форма, куда.'];
+function flip(fn){var r0=sw.map(function(e){return e.getBoundingClientRect()});fn();if(!ANIM)return;sw.forEach(function(e,i){var r1=e.getBoundingClientRect();if(!r0[i].width||!r1.width)return;G.fromTo(e,{x:r0[i].left-r1.left,y:r0[i].top-r1.top},{x:0,y:0,duration:.6,ease:'power3.inOut',overwrite:true})})}
+function sov(i){if(i===sSt)return;sSt=i;sCap.innerHTML=SC[i];
+  flip(function(){sw.forEach(function(e){var k=+e.getAttribute('data-k'),ru=e.getAttribute('data-ru'),tr=e.getAttribute('data-tr');e.style.order=i>=1?k:'';
+    var hide=(i===0&&!ru);e.style.display=hide?'none':'';
+    e.textContent=(i>=2||!ru)?tr:ru;e.lang=(i>=2||!ru)?'en':'ru'})});
+  var h=sw[0];if(ANIM&&i===1){G.fromTo(h,{scale:.4,opacity:0},{scale:1,opacity:1,duration:.5,ease:'back.out(2)'})}
+  sLab.textContent=i>=2?'Так спросит англичанин':(i===1?'Переставляем':'Так спросишь по-русски');
+}
+sov(0);
+if(ANIM){ScrollTrigger.create({trigger:'#sov',start:'center center',end:function(){return '+='+Math.round(innerHeight*1.1)},pin:true,scrub:true,onUpdate:function(s){sov(Math.min(2,Math.floor(s.progress*3.0001)))}})}
+else{var nb2=document.createElement('div');nb2.className='btns';nb2.style.justifyContent='center';nb2.innerHTML='<button class="btn blue" type="button">Дальше</button>';$('#sov').appendChild(nb2);nb2.firstChild.addEventListener('click',function(){sov((sSt+1)%3)})}
+
+/* vocab */
+var voc=$('#voc'),vm=$('#vocMore');
+vm.addEventListener('click',function(){var a=voc.classList.toggle('all');vm.textContent=a?'Свернуть':'Показать все глаголы';vm.setAttribute('aria-expanded',a);if(a&&ANIM)G.fromTo($$('#voc tr.more'),{opacity:0,y:14},{opacity:1,y:0,stagger:.05,duration:.4});if(ANIM)ScrollTrigger.refresh()});
+if(ANIM){var rows=$$('#voc tbody tr:not(.more)');G.set(rows,{opacity:0,x:-24});ScrollTrigger.create({trigger:'#voc',start:'top 80%',once:true,onEnter:function(){G.to(rows,{opacity:1,x:0,stagger:.08,duration:.5,ease:'power2.out'})}})}
+
+/* flips */
+$$('.flip').forEach(function(f){function t(){var on=f.classList.toggle('on');f.setAttribute('aria-pressed',on)}f.addEventListener('click',function(e){if(e.target.closest('.say'))return;t()});f.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}})});
+
+/* details refresh */
+$$('details').forEach(function(d){d.addEventListener('toggle',function(){if(ANIM)ScrollTrigger.refresh()})});
+
+/* quiz */
+var Q=[
+ {t:'mc',q:'Как сказать: "Я живу в Риме три года"?',o:['I live in Rome for three years.',"I've lived in Rome for three years.",'I lived in Rome three years.'],a:1,w:'Началось три года назад и продолжается: have + V3 и for. I lived значит "жил", история закончилась.'},
+ {t:'mc',q:'She ___ finished the report.',o:['have','has','is'],a:1,w:'he, she, it берут has: she has finished.'},
+ {t:'in',q:'Третья форма от go:',a:['gone'],w:'go, went, gone. went это вторая форма, после have она не встаёт.'},
+ {t:'mc',q:'I have lived here ___ Monday.',o:['for','since'],a:1,w:'Monday это точка старта, значит since. for ставят перед сроком: for two days.'},
+ {t:'mc',q:'I have lived here ___ two weeks.',o:['for','since'],a:0,w:'Две недели это срок, значит for. since two weeks англичанин не скажет.'},
+ {t:'ord',q:'Собери вопрос: "Ты когда-нибудь была в Лондоне?"',w:['been','Have','to London?','ever','you'],a:'Have you ever been to London?',x:'have выходит вперёд, потом кто, ever, третья форма и куда. Про места после been ставят to.'},
+ {t:'mc',q:'I ___ him yesterday.',o:['have seen','saw'],a:1,w:'yesterday это точное время в прошлом. С ним только Past Simple: I saw him yesterday.'},
+ {t:'mc',q:'Have you finished ___?',o:['yet','already','since'],a:0,w:'В вопросе в конце фразы ставят yet: Have you finished yet? already обычно стоит между have и V3.'},
+ {t:'in',q:'Сожми, как в разговоре: I have',a:["i've","i’ve","i've"],w:"I've. Апостроф вместо ha, звучит как \"айв\"."},
+ {t:'mc',q:'Анна уехала в Лондон и сейчас там. Как сказать?',o:['She has been to London.','She has gone to London.'],a:1,w:'gone значит уехала и пока там. been значит побывала и вернулась.'}
+];
+var qz=$('#qz'),sc=0,done=0,scEl=$('#score');
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function upd(){scEl.textContent=sc+' из '+Q.length+(done===Q.length?(sc>=8?'. Present Perfect: done.':'. Ещё круг, и будет лучше.'):'')}
+function why(box,ok,txt){var w=$('.why',box);w.innerHTML='<b class="res">'+(ok?'Верно.':'Не совсем.')+'</b>'+esc(txt);w.classList.add('show');done++;if(ok)sc++;upd()}
+Q.forEach(function(q,i){var d=document.createElement('div');d.className='q';var h='<h3><span class="nn">'+(i+1)+'</span><span>'+esc(q.q)+'</span></h3>';
+  if(q.t==='mc'){h+='<div class="opts">'+q.o.map(function(o,j){return '<button class="opt" type="button" data-j="'+j+'"'+(/[a-z]/i.test(o)&&!/[а-я]/i.test(o)?' lang="en"':'')+'>'+esc(o)+'</button>'}).join('')+'</div>'}
+  if(q.t==='in'){h+='<div class="inp"><input type="text" lang="en" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Ответ"><button class="btn blue" type="button">Проверить</button></div><div class="kb" aria-label="Апостроф">'+["'"].map(function(c){return '<button type="button" aria-label="Апостроф">'+c+'</button>'}).join('')+'</div>'}
+  if(q.t==='ord'){var sh=q.w.slice();h+='<div class="build" aria-live="polite"></div><div class="pool">'+sh.map(function(w){return '<button class="wc" type="button" lang="en">'+esc(w)+'</button>'}).join('')+'</div><div class="btns" style="margin-top:10px"><button class="btn blue" type="button" data-chk>Проверить</button><button class="btn yel" type="button" data-rst>Сначала</button></div>'}
+  h+='<div class="why" aria-live="polite"></div>';d.innerHTML=h;qz.appendChild(d);
+  if(q.t==='mc'){var bs=$$('.opt',d);bs.forEach(function(b){b.addEventListener('click',function(){var j=+b.getAttribute('data-j'),ok=j===q.a;bs.forEach(function(x){x.disabled=true});bs[q.a].classList.add('ok');if(!ok)b.classList.add('no');why(d,ok,q.w)})})}
+  if(q.t==='in'){var inp=$('input',d),bt=$('.inp .btn',d),fin=false;$$('.kb button',d).forEach(function(k){k.addEventListener('click',function(){inp.value+=k.textContent;inp.focus()})});
+    function chk(){if(fin)return;var v=inp.value.trim().toLowerCase().replace(/\s+/g,' ');if(!v){toast('Сначала напиши ответ.');return}fin=true;var ok=q.a.indexOf(v)>-1;inp.style.borderColor=ok?'var(--greenD)':'var(--pinkD)';inp.disabled=true;bt.disabled=true;why(d,ok,(ok?'':'Правильно: '+q.a[0]+'. ')+q.w)}
+    bt.addEventListener('click',chk);inp.addEventListener('keydown',function(e){if(e.key==='Enter')chk()})}
+  if(q.t==='ord'){var bd=$('.build',d),pool=$('.pool',d),fin2=false;
+    pool.addEventListener('click',function(e){var b=e.target.closest('.wc');if(!b||fin2)return;bd.appendChild(b)});
+    bd.addEventListener('click',function(e){var b=e.target.closest('.wc');if(!b||fin2)return;pool.appendChild(b)});
+    $('[data-rst]',d).addEventListener('click',function(){if(fin2)return;$$('.wc',bd).forEach(function(b){pool.appendChild(b)})});
+    $('[data-chk]',d).addEventListener('click',function(){if(fin2)return;var s=$$('.wc',bd).map(function(b){return b.textContent}).join(' ');if($$('.wc',bd).length<q.w.length){toast('Собери все слова.');return}fin2=true;var ok=s===q.a;bd.style.borderColor=ok?'var(--greenD)':'var(--pinkD)';why(d,ok,(ok?'':'Правильно: '+q.a+'. ')+q.x)})}
+});
+upd();
+
+window.__G=G;window.__ANIM=ANIM;window.__toast=toast;window.__count=count;
+addEventListener('load',function(){if(ANIM)ScrollTrigger.refresh()});
+})();
+
+</script>
+<script>
+(function(){
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+var G=window.__G,ANIM=window.__ANIM;
+/* counters */
+$$('#stats .cnt').forEach(function(c){if(!ANIM)return;c.textContent='0';ScrollTrigger.create({trigger:c,start:'top 88%',once:true,onEnter:function(){window.__count(c)}})});
+/* bars + day */
+var bi=$$('#bars i');if(ANIM){G.set(bi,{scaleY:0});ScrollTrigger.create({trigger:'#bars',start:'top 80%',once:true,onEnter:function(){G.to(bi,{scaleY:1,duration:.9,stagger:.12,ease:'back.out(1.6)'})}})}
+var db=$$('#dbar div');if(ANIM){G.set(db,{scaleX:0,opacity:0});ScrollTrigger.create({trigger:'#dbar',start:'top 82%',once:true,onEnter:function(){G.to(db,{scaleX:1,opacity:1,duration:.6,stagger:.35,ease:'power2.out'})}})}
+/* lazy video */
+var vs=$$('video.lz');if('IntersectionObserver' in window){var vo=new IntersectionObserver(function(es){es.forEach(function(en){var v=en.target;if(en.isIntersecting){if(!v.src){v.src=v.getAttribute('data-src')}v.muted=true;var p=v.play();if(p&&p.catch)p.catch(function(){})}else{v.pause()}})},{threshold:.3});vs.forEach(function(v){vo.observe(v)})}
+/* delay slider */
+var dr=$('#dlR'),dY=$('#dlY'),dRu=$('#dlRu'),dD=$('#dlD'),dDt=$('#dlDt'),dC=$('#dlC'),dS=$('#dlSay');
+function pl(n,a,b,c){var m=n%10,h=n%100;if(m===1&&h!==11)return a;if(m>=2&&m<=4&&(h<12||h>14))return b;return c}
+function dl(){var y=+dr.value,d=y*365,yw=y===1?'1 year':y+' years',ru=y+' '+pl(y,'год','года','лет'),c=(3000/d).toFixed(1).replace('.',',');
+  dY.textContent=yw;dS.setAttribute('data-say',"I've been planning to learn English for "+yw+'.');
+  dRu.textContent='Собираюсь выучить английский уже '+ru+'. Да, это Present Perfect Continuous. Я же говорил, что оно вернётся.';
+  dD.textContent=d.toLocaleString('ru-RU');dDt.textContent=pl(d,'день','дня','дней')+' ты уже ждёшь';
+  dC.textContent='30 € на эти дни: '+c+' цента в день. Ждать дольше дороже.';
+  if(ANIM)G.fromTo(dY,{scale:1.25},{scale:1,duration:.35,ease:'back.out(2)'})}
+dr.addEventListener('input',dl);dl();
+/* picker */
+var R={silent:['Gemini и разговор вслух','В каждом уровне есть практика с ИИ в Gemini: магазин, касса, аптека, врач. Сценка, где отвечаешь сам и вслух. А карта советует раз в неделю говорить с живым собеседником.'],work:['Уровень B2-C1 и Writing','На B2-C1 учёба, работа и споры на английском. Плюс раздел Writing и грамматика по темам, чтобы письмо рекрутеру звучало так, как ты думаешь.'],exam:['Грамматика по темам и тесты','Грамматика разложена по уровням, в конце этапа тест. В архиве 700+ материалов, среди них экзамены.'],zero:['Карта A0-A1','База A0 за 6 недель, A1 примерно за 16 недель по карте, тест в конце. Начинаешь с первого дня, дальше карта ведёт сама.'],ear:['10 минут аудио каждый день','В каждом дне по карте 10 минут слушаешь. В архиве фильмы и аудио, на B2-C1 подборка мультфильмов, YouTube и подкастов.'],lvl:['Тест на уровень','Первый шаг на карте это тест. Он скажет, с какой из трёх карт начать: A0-A1, A2-B1 или B2-C1.']};
+var pr=$('#pickR');$$('#pick button').forEach(function(b){b.addEventListener('click',function(){$$('#pick button').forEach(function(x){x.classList.toggle('on',x===b)});var r=R[b.getAttribute('data-k')];pr.innerHTML='<div class="card"><h3>'+r[0]+'</h3><p>'+r[1]+'</p><a class="btn yel" href="#price">Хочу доступ</a></div>';if(ANIM)G.fromTo(pr.firstChild,{opacity:0,y:16},{opacity:1,y:0,duration:.4})})});
+/* honest timer */
+var KEY='pp_end',LEN=15*60*1000,end=0,mm=$('#tM'),ss=$('#tS'),dt=$('#dT'),tt=$('#tT'),iv;
+function rd(){try{return +localStorage.getItem(KEY)||0}catch(e){return 0}}function wr(v){try{localStorage.setItem(KEY,v)}catch(e){}}
+end=rd();if(!end||end<Date.now()-LEN*4){end=Date.now()+LEN;wr(end)}
+function tick(){var l=Math.max(0,end-Date.now()),m=Math.floor(l/60000),s=Math.floor(l%60000/1000),t=(m<10?'0':'')+m+':'+(s<10?'0':'')+s;mm.textContent=(m<10?'0':'')+m;ss.textContent=(s<10?'0':'')+s;dt.textContent=t;if(l<=0){clearInterval(iv);tt.textContent='Время вышло. Цена та же: 30 €. Я же говорил, что таймер честный. Time has run out, кстати, тоже Present Perfect.'}}
+tick();iv=setInterval(tick,1000);
+/* dock */
+var dock=$('#dock'),start=$('#oshibki'),price=$('#price');function dk(){var st=start.getBoundingClientRect().top,pr2=price.getBoundingClientRect();dock.classList.toggle('show',st<innerHeight*.5&&!(pr2.top<innerHeight&&pr2.bottom>0))}addEventListener('scroll',dk,{passive:true});dk();
+})();
+</script>
+</body>
+</html>

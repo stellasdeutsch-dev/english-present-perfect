@@ -1,0 +1,7 @@
+# Люди на картинках (все: Диас)
+- dias-window-book.webp ← ~/dias/shared/dias-photos-web/dias-IMG_2058.webp (Диас)
+- dias-window-read.webp ← ~/dias/shared/dias-photos-web/dias-IMG_2056.webp (Диас)
+- dias-coffee.webp ← ~/dias/shared/dias-photos-web/dias-IMG_8898-3.webp (Диас)
+- dias-colosseum.webp ← ~/dias/shared/dias-photos-web/dias-IMG_1690.webp (Диас)
+- dias-laptop.webp ← ~/dias/shared/dias-photos-web/dias-IMG_2054.webp (Диас)
+- dias-vatican.webp ← ~/dias/shared/dias-photos-web/dias-IMG_8084-3.webp (Диас)
